@@ -1,0 +1,193 @@
+/* =====================================================
+   GPD. PENAL — Global Styles
+   Color palette:
+     Deep Black:    #0F0F12
+     Anthracite:    #1C1F26
+     Cold White:    #F2F2F2
+     Accent Burguñdy: #8C182A  ← ACCENTS ONLY (lines, labels, btn bg, highlights)
+     Border Bronze: #A68942
+     Text Metallic: #A6ABB6
+   ===================================================== */
+
+/* ── Typography ─────────────────────────────────────── */
+/* Only use Cormorant Garamond (headings) and Inter (body). Never Arial, serif, or Cinzel. */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;700&display=swap');
+
+body,
+p,
+a,
+span,
+li,
+div,
+button,
+input,
+textarea {
+    font-family: 'Inter', 'Helvetica Neue', 'Helvetica', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-serif-cormorant {
+    font-family: 'Cormorant Garamond', 'Georgia', serif;
+    color: #F2F2F2;
+}
+
+/* ── Hero: Background Image Filter ─────────────────── */
+.hero-img-filter {
+    filter: sepia(0.05) brightness(0.65) contrast(1.1);
+    transition: opacity 3s ease;
+    object-fit: cover;
+}
+
+/* ── Hero: Atmospheric Overlay (RESTORED) ──────────── */
+/* Vignette-style: dark bottom, lighter top */
+.hero-overlay {
+    background: linear-gradient(to bottom,
+            rgba(15, 15, 18, 0.3) 0%,
+            rgba(15, 15, 18, 0.5) 40%,
+            rgba(15, 15, 18, 0.92) 100%);
+}
+
+/* ── Hero Title: Plain White Cold (No animation on title) ── */
+.hero-title {
+    color: #F2F2F2;
+}
+
+/* ── CTA Button: Metallic Shimmer ───────────────────── */
+.hero-cta {
+    position: relative;
+    overflow: hidden;
+    padding: 16px 36px;
+    background: #8C182A;
+    color: #F2F2F2;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: background 0.4s ease, transform 0.3s ease;
+    border: 1px solid rgba(166, 137, 66, 0.3);
+}
+
+.hero-cta:hover {
+    background: #6e1020;
+    transform: translateY(-2px);
+}
+
+/* The metallic golden shimmer streak */
+.hero-cta::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -120%;
+    width: 20%;
+    height: 300%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(198, 160, 60, 0.05),
+            rgba(245, 220, 130, 0.05),
+            rgba(198, 160, 60, 0.055),
+            transparent);
+    transform: rotate(20deg) scaleX(0.5);
+    transition: left 1.5s cubic-bezier(0.16, 1, 0.3, 1), transform 1.5s cubic-bezier(0.16, 1, 0.3, 1), background 1.5s ease;
+}
+
+.hero-cta:hover::after {
+    left: 150%;
+    transform: rotate(45deg) scaleX(2.5);
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(198, 160, 60, 0.1),
+            rgba(245, 220, 130, 0.1),
+            rgba(198, 160, 60, 0.1),
+            transparent);
+}
+
+/* ── Footer: Stein & Markus Inspired ───────────────── */
+.footer-spacious {
+    position: relative;
+    padding: 120px 8% 60px 8%;
+    color: #F2F2F2;
+    overflow: hidden;
+    background: #0a111a;
+}
+
+.footer-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0.35;
+}
+
+/* Lighter overlay so imagen_2.jpg is more visible */
+.footer-overlay-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right,
+            rgba(10, 17, 26, 0.88) 0%,
+            rgba(10, 17, 26, 0.60) 60%,
+            rgba(10, 17, 26, 0.40) 100%);
+    z-index: 1;
+}
+
+.btn-top {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #A68942;
+    color: #F2F2F2;
+    padding: 15px 30px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    z-index: 10;
+    transition: background 0.3s ease;
+}
+
+.btn-top:hover {
+    background: #8a7035;
+}
+
+/* ── Overlap Lines (Jurisprudencia Section) ─────────── */
+.overlap-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(166, 137, 66, 0.4);
+    pointer-events: none;
+    z-index: 5;
+    transition: transform 0.5s ease;
+}
+
+.overlap-line-tl {
+    transform: translate(-10px, -10px);
+}
+
+.overlap-line-br {
+    transform: translate(10px, 10px);
+}
+
+.plaque-container:hover .overlap-line-tl {
+    transform: translate(-15px, -15px);
+}
+
+.plaque-container:hover .overlap-line-br {
+    transform: translate(15px, 15px);
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áreas de Intervención | GPD. Legal</title>
+    <!-- External CSS Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;700&family=Roboto+Mono:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS with Custom Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-black': '#0F0F12',
+                        'anthracite': '#1C1F26',
+                        'cold-white': '#F2F2F2',
+                        'accent-burgundy': '#8C182A',
+                        'border-bronze': '#A68942',
+                        'text-metallic': '#A6ABB6',
+                    },
+                    fontFamily: {
+                        'serif-cormorant': ['Cormorant Garamond', 'serif'],
+                        'sans-inter': ['Inter', 'sans-serif'],
+                        'mono-roboto': ['Roboto Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-deep-black text-cold-white font-sans-inter overflow-x-hidden pt-24">
+    <!-- Header (Same as index) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
+        <div class="flex justify-between items-center h-24">
+            <div class="pl-[8%] flex items-center">
+                <a href="index.html" class="font-serif-cormorant text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
+            </div>
+            <nav
+                class="hidden lg:flex items-center space-x-10 text-[11px] tracking-[0.2em] font-sans-inter uppercase font-medium text-text-metallic">
+                <a href="index.html" class="hover:text-cold-white transition-colors">Inicio</a>
+                <a href="nosotros.html" class="hover:text-cold-white transition-colors">Sobre Nosotros</a>
+                <a href="areas.html"
+                    class="text-cold-white transition-colors underline decoration-accent-burgundy underline-offset-8">Áreas</a>
+                <a href="testimonios.html" class="hover:text-cold-white transition-colors">Testimonios</a>
+                <a href="index.html#contacto" class="hover:text-cold-white transition-colors">Contacto</a>
+            </nav>
+            <div class="nav-cta-box h-full px-10 flex flex-col justify-center text-center">
+                <p class="text-[9px] tracking-widest uppercase text-text-metallic mb-1">Llamá para una consulta
+                    confidencial</p>
+                <a href="tel:+"
+                    class="font-serif-cormorant text-2xl text-cold-white hover:text-border-bronze transition-colors tracking-widest">(310)
+                    557-1700</a>
+                <p class="text-[8px] tracking-[0.3em] uppercase text-border-bronze mt-1 font-bold">Disponible las 24hs
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="px-[8%] py-32">
+        <header class="mb-32" data-aos="fade">
+            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">jurisprudencia
+                técnica especializada.</p>
+            <h1 class="font-serif-cormorant text-6xl md:text-8xl font-bold uppercase tracking-tighter leading-none">
+                ÁREAS DE<br>INTERVENCIÓN.</h1>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-32 border-t border-white border-opacity-5 pt-32">
+            <div data-aos="fade">
+                <h2 class="font-serif-cormorant text-4xl mb-8 text-border-bronze">Crimen Organizado y Narcotráfico</h2>
+                <p class="text-text-metallic text-lg leading-relaxed mb-8">Defensa técnica en causas federales
+                    complejas. Intervención en procesos de extradición y delitos transnacionales.</p>
+                <ul
+                    class="font-sans-inter text-[10px] text-border-bronze space-y-2 uppercase tracking-[0.4em] font-bold">
+                    <li>[ + ] Ley 23.737</li>
+                    <li>[ + ] Asociación Ilícita</li>
+                    <li>[ + ] Lavado de Activos</li>
+                </ul>
+            </div>
+            <div data-aos="fade" data-aos-delay="200">
+                <h2 class="font-serif-cormorant text-4xl mb-8 text-border-bronze">Derecho Penal Económico</h2>
+                <p class="text-text-metallic text-lg leading-relaxed mb-8">Estrategia en delitos tributarios, aduaneros
+                    y defraudaciones societarias de gran escala.</p>
+                <ul
+                    class="font-sans-inter text-[10px] text-border-bronze space-y-2 uppercase tracking-[0.4em] font-bold">
+                    <li>[ + ] Compliance Criminal</li>
+                    <li>[ + ] Evasión Fiscal</li>
+                    <li>[ + ] Delitos Bancarios</li>
+                </ul>
+            </div>
+            <div data-aos="fade">
+                <h2 class="font-serif-cormorant text-4xl mb-8 text-border-bronze">Homicidios y Delitos Graves</h2>
+                <p class="text-text-metallic text-lg leading-relaxed mb-8">Litigación avanzada en juicios por jurados y
+                    tribunales orales de alta complejidad.</p>
+                <ul
+                    class="font-sans-inter text-[10px] text-border-bronze space-y-2 uppercase tracking-[0.4em] font-bold">
+                    <li>[ + ] Juicios por Jurados</li>
+                    <li>[ + ] Casación Penal</li>
+                    <li>[ + ] Recursos Extraordinarios</li>
+                </ul>
+            </div>
+            <div data-aos="fade" data-aos-delay="200">
+                <h2 class="font-serif-cormorant text-4xl mb-8 text-border-bronze">Corrupción Administrativa</h2>
+                <p class="text-text-metallic text-lg leading-relaxed mb-8">Defensa de funcionarios públicos y actores
+                    políticos en causas de malversación y peculado.</p>
+                <ul
+                    class="font-sans-inter text-[10px] text-border-bronze space-y-2 uppercase tracking-[0.4em] font-bold">
+                    <li>[ + ] Ética Pública</li>
+                    <li>[ + ] Defensa Técnica</li>
+                    <li>[ + ] Magistratura</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section: Stein & Markus Inspired -->
+    <footer id="contacto" class="footer-spacious">
+        <img src="upscaled/imagen_2.jpg" class="footer-bg-img" alt="Branding Background">
+        <div class="footer-overlay-gradient"></div>
+
+        <!-- Top Right Navigation Toggle -->
+        <a href="#" class="btn-top">Top</a>
+
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-12 items-start py-10">
+            <!-- Left Header / Logo / Contact -->
+            <div class="md:col-span-4">
+                <h2 class="font-serif-cormorant text-4xl text-white font-bold tracking-tighter mb-10 leading-none">
+                    <span class="text-[10px] block font-sans-inter tracking-[0.4em] text-border-bronze mb-2">UNIDAD DE
+                        ÉLITE PENAL</span>
+                    GPD.
+                </h2>
+
+                <div class="mb-10">
+                    <p class="text-[10px] tracking-widest uppercase text-text-metallic mb-2">Contacto Directo</p>
+                    <a href="tel:+"
+                        class="font-serif-cormorant text-5xl text-white hover:text-border-bronze transition-colors">(310)
+                        557-1700</a>
+                </div>
+
+                <div class="flex space-x-6 text-xl text-border-bronze">
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Links Column -->
+            <div class="md:col-span-2">
+                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Enlaces
+                </h4>
+                <ul class="space-y-4 font-sans-inter text-text-metallic text-xs uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-border-bronze transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="hover:text-border-bronze transition-colors">Sobre Nosotros</a>
+                    </li>
+                    <li><a href="areas.html" class="hover:text-border-bronze transition-colors">Áreas</a></li>
+                    <li><a href="testimonios.html" class="hover:text-border-bronze transition-colors">Testimonios</a>
+                    </li>
+                    <li><a href="#" class="hover:text-border-bronze transition-colors">Buscador</a></li>
+                </ul>
+            </div>
+
+            <!-- Locations Column 1 -->
+            <div class="md:col-span-3">
+                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Sede
+                    Central La Plata</h4>
+                <div class="text-text-metallic text-xs leading-loose tracking-widest mb-6">
+                    <p>Calle Ficticia 1234, PB</p>
+                    <p>Plaza Moreno, La Plata</p>
+                    <p>Buenos Aires, AR 1900</p>
+                </div>
+                <a href="#"
+                    class="text-border-bronze text-[10px] uppercase font-bold tracking-widest hover:text-white transition-colors">Mapa
+                    & Direcciones</a>
+            </div>
+
+            <!-- Locations Column 2 -->
+            <div class="md:col-span-3">
+                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Buenos
+                    Aires Center</h4>
+                <div class="text-text-metallic text-xs leading-loose tracking-widest mb-6">
+                    <p>Av. Alvear 1900</p>
+                    <p>Recoleta, CABA</p>
+                    <p>Buenos Aires, AR 1014</p>
+                </div>
+                <a href="#"
+                    class="text-border-bronze text-[10px] uppercase font-bold tracking-widest hover:text-white transition-colors">Mapa
+                    & Direcciones</a>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div
+            class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
+            <p>&copy; 2026 GPD PENAL. TODOS LOS DERECHOS RESERVADOS.</p>
+            <div class="flex space-x-12 mt-6 md:mt-0">
+                <a href="#" class="hover:text-white">Aviso Legal</a>
+                <a href="#" class="hover:text-white">Protocolo de Crisis</a>
+                <a href="#" class="hover:text-white">Políticas de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true });
+    </script>
+</body>
+
+</html>

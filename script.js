@@ -1,0 +1,36 @@
+/**
+ * GPD Legal Firm - Client-side Logic
+ * Handles animations (AOS.js) and carrousels (Swiper.js)
+ */
+
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Swiper Hero: Slow crossfade, non-interactive
+    const heroSwiper = new Swiper('.heroSwiper', {
+        effect: 'fade',
+        speed: 3000,
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+        allowTouchMove: false,
+        pointerEventsNone: true,
+    });
+
+    // 2. Partner Dossier: Static Grid (Swiper removed)
+
+    // 3. AOS: Scroll animations (Fade only as per request)
+    AOS.init({
+        duration: 1200,
+        once: true,
+        offset: 100,
+        easing: 'ease-out',
+    });
+
+    // 4. Burger/Menu interaction placeholder
+    const menuBtn = document.querySelector('header button');
+    if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+            console.log('Menu interaction triggered. (Brutalist mode: Minimal feedback).');
+        });
+    }
+});
