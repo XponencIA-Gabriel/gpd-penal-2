@@ -342,30 +342,33 @@
     <section class="relative bg-deep-black min-h-[700px] flex items-center py-32">
         <!-- Parallax Map Background fading to right -->
         <div class="absolute inset-y-0 left-0 w-full lg:w-[65%] z-0" data-aos="fade">
-            <a href="contacto.html" class="block w-full h-full relative group overflow-hidden">
+            <a href="contacto.html#mapa" class="block w-full h-full relative group overflow-hidden">
+                <!-- Parallax Map Image -->
                 <img src="media/mapa_la_plata.jpg"
-                    class="w-full h-[120%] object-cover grayscale opacity-30 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-70 group-hover:scale-[1.03]"
-                    style="transform: translateY(-10%);" id="parallax-map" alt="Abrir Mapa Interactivo">
+                    class="w-full h-[115%] object-cover grayscale opacity-50 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100"
+                    style="transform: translateY(-5%);" id="parallax-map" alt="Abrir Mapa Interactivo">
 
                 <!-- Gradients for blending into the background -->
                 <div
-                    class="absolute inset-0 bg-gradient-to-r from-transparent via-deep-black/60 to-deep-black pointer-events-none">
+                    class="absolute inset-0 bg-gradient-to-r from-transparent via-deep-black/40 to-deep-black pointer-events-none">
                 </div>
                 <div
-                    class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-deep-black pointer-events-none opacity-90">
+                    class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-deep-black pointer-events-none opacity-60">
                 </div>
 
-                <!-- Text Overlay -->
-                <div
-                    class="absolute inset-0 flex items-center justify-center lg:justify-start lg:pl-[15%] transition-transform duration-500 group-hover:translate-x-2">
-                    <p
-                        class="font-sans-inter text-[11px] md:text-sm tracking-[0.4em] uppercase text-border-bronze flex items-center gap-4 font-bold px-8 py-4 bg-deep-black/60 backdrop-blur-md shadow-2xl border border-white/5 group-hover:bg-deep-black/80 transition-colors">
-                        Abrir Mapa Interactivo
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
-                    </p>
+                <!-- Text Overlay Parallax Wrapper -->
+                <div class="absolute inset-0 z-10" id="parallax-button" style="transform: translateY(-5%);">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center lg:justify-start lg:pl-[15%] transition-transform duration-500 group-hover:translate-x-2">
+                        <p
+                            class="font-sans-inter text-[11px] md:text-sm tracking-[0.4em] uppercase text-border-bronze flex items-center gap-4 font-bold px-8 py-4 bg-deep-black/60 backdrop-blur-md shadow-2xl border border-white/5 group-hover:bg-deep-black/80 transition-colors">
+                            Abrir Mapa Interactivo
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </p>
+                    </div>
                 </div>
             </a>
         </div>
@@ -445,6 +448,7 @@
         // Image Parallax Effect (Left Column Map)
         window.addEventListener('scroll', () => {
             const parallax = document.getElementById('parallax-map');
+            const parallaxBtn = document.getElementById('parallax-button');
             if (parallax) {
                 // Calculate position relative to viewport
                 const rect = parallax.getBoundingClientRect();
@@ -454,10 +458,17 @@
                 if (rect.top < windowHeight && rect.bottom > 0) {
                     // Calculate a percentage based on position in viewport
                     const scrollPercent = (rect.top / windowHeight);
-                    // Efecto inverso: al scrollear hacia abajo (el elemento sube en la pantalla, scrollPercent disminuye),
+                    // Efecto inverso: al scrollear hacia abajo (el elemento sube en la pantalla, scrollPercent disminuye), 
                     // la imagen de fondo baja (translateY aumenta) para dar sensación de lejanía y lentitud
-                    const offset = (1 - scrollPercent) * 20 - 10;
-                    parallax.style.transform = `translateY(${offset}%)`;
+                    const offsetMap = (1 - scrollPercent) * 15 - 10;
+                    parallax.style.transform = `translateY(${offsetMap}%)`;
+
+                    if (parallaxBtn) {
+                        // El botón también tiene parallax, pero ligeramente más sutil que el fondo
+                        // para crear profundidad.
+                        const offsetBtn = (1 - scrollPercent) * 8 - 5;
+                        parallaxBtn.style.transform = `translateY(${offsetBtn}%)`;
+                    }
                 }
             }
         });
