@@ -149,7 +149,7 @@
             <div class="relative w-full">
                 <!-- Central/Left Line -->
                 <div
-                    class="absolute left-6 md:left-1/2 top-0 bottom-0 w-[2px] bg-border-bronze opacity-40 -translate-x-1/2">
+                    class="absolute left-6 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-white via-border-bronze to-transparent opacity-50 -translate-x-1/2 mt-2">
                 </div>
 
                 <!-- Milestone 1 (Left Desktop) -->
@@ -345,8 +345,8 @@
             <a href="contacto.html#mapa" class="block w-full h-full relative group overflow-hidden">
                 <!-- Parallax Map Image -->
                 <img src="media/mapa_la_plata.jpg"
-                    class="w-full h-[115%] object-cover grayscale opacity-50 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100"
-                    style="transform: translateY(-5%);" id="parallax-map" alt="Abrir Mapa Interactivo">
+                    class="w-full h-[125%] object-cover grayscale opacity-50 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100 -mt-10"
+                    style="transform: translateY(-25%);" id="parallax-map" alt="Abrir Mapa Interactivo">
 
                 <!-- Gradients for blending into the background -->
                 <div
@@ -357,7 +357,7 @@
                 </div>
 
                 <!-- Text Overlay Parallax Wrapper -->
-                <div class="absolute inset-0 z-10" id="parallax-button" style="transform: translateY(-5%);">
+                <div class="absolute inset-0 z-10" id="parallax-button" style="transform: translateY(-15%);">
                     <div
                         class="absolute inset-0 flex items-center justify-center lg:justify-start lg:pl-[15%] transition-transform duration-500 group-hover:translate-x-2">
                         <p
@@ -458,15 +458,15 @@
                 if (rect.top < windowHeight && rect.bottom > 0) {
                     // Calculate a percentage based on position in viewport
                     const scrollPercent = (rect.top / windowHeight);
-                    // Efecto inverso: al scrollear hacia abajo (el elemento sube en la pantalla, scrollPercent disminuye), 
+                    // Efecto inverso: al scrollear hacia abajo (el elemento sube en la pantalla, scrollPercent disminuye),
                     // la imagen de fondo baja (translateY aumenta) para dar sensación de lejanía y lentitud
-                    const offsetMap = (1 - scrollPercent) * 15 - 10;
+                    const offsetMap = (1 - scrollPercent) * 20 - 25;
                     parallax.style.transform = `translateY(${offsetMap}%)`;
 
                     if (parallaxBtn) {
                         // El botón también tiene parallax, pero ligeramente más sutil que el fondo
                         // para crear profundidad.
-                        const offsetBtn = (1 - scrollPercent) * 8 - 5;
+                        const offsetBtn = (1 - scrollPercent) * 10 - 15;
                         parallaxBtn.style.transform = `translateY(${offsetBtn}%)`;
                     }
                 }
@@ -539,10 +539,10 @@
         <div
             class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
             <p>&copy; 2026 GPD. TODOS LOS DERECHOS RESERVADOS.</p>
-            <div class="flex space-x-12 mt-6 md:mt-0">
-                <a href="#" class="hover:text-white">Aviso Legal</a>
-                <a href="#" class="hover:text-white">Protocolo de Crisis</a>
-                <a href="#" class="hover:text-white">Políticas de Privacidad</a>
+            <div class="flex items-center space-x-4 text-[10px] tracking-widest uppercase mb-4 md:mb-0">
+                <a href="politicas-de-privacidad.html" class="hover:text-white">Políticas de Privacidad</a>
+                <span class="text-text-metallic">|</span>
+                <a href="aviso-legal.html" class="hover:text-white">Aviso Legal</a>
             </div>
         </div>
     </footer>
