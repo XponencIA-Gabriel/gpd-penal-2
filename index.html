@@ -454,8 +454,10 @@
                 if (rect.top < windowHeight && rect.bottom > 0) {
                     // Calculate a percentage based on position in viewport
                     const scrollPercent = (rect.top / windowHeight);
-                    // Map it from roughly -15% to +5% for subtle movement
-                    parallax.style.transform = `translateY(${scrollPercent * 15 - 15}%)`;
+                    // Efecto inverso: al scrollear hacia abajo (el elemento sube en la pantalla, scrollPercent disminuye),
+                    // la imagen de fondo baja (translateY aumenta) para dar sensación de lejanía y lentitud
+                    const offset = (1 - scrollPercent) * 20 - 10;
+                    parallax.style.transform = `translateY(${offset}%)`;
                 }
             }
         });
