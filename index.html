@@ -123,7 +123,7 @@
 
     <!-- C. El Manifiesto -->
     <section class="bg-anthracite py-32 px-[8%] relative z-10 border-y border-white border-opacity-5">
-        <div class="max-w-[50%] text-left" data-aos="fade-up">
+        <div class="max-w-[50%] text-left" data-aos="fade">
             <h3 class="font-serif-cormorant text-5xl mb-12">manifiesto institucional.</h3>
             <div class="space-y-8 text-text-metallic font-light leading-relaxed max-w-xl text-base">
                 <p>
@@ -339,47 +339,106 @@
     </section>
 
     <!-- Section: Contacto Home -->
-    <section class="relative py-32 px-[8%] overflow-hidden border-t border-white border-opacity-5">
-        <!-- Background Overlay (10% Opacity) -->
-        <div class="absolute inset-0 bg-deep-black opacity-10 pointer-events-none z-0"></div>
+    <section
+        class="relative py-48 px-[8%] overflow-hidden border-t border-white border-opacity-5 flex items-center justify-center">
+        <!-- Parallax Background Image -->
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <img src="media/mapa_la_plata.jpg"
+                class="w-full h-[120%] object-cover grayscale opacity-20 transition-transform duration-700 pointer-events-none"
+                style="transform: translateY(-10%);" id="parallax-map" alt="Mapa La Plata">
+            <!-- Semi-transparent Overlay -->
+            <div class="absolute inset-0 bg-deep-black opacity-40"></div>
+        </div>
 
-        <div class="relative z-10 flex flex-col md:flex-row items-center gap-16">
-            <!-- Left: Info -->
-            <div class="md:w-1/2" data-aos="fade-right">
-                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">línea de respuesta
-                    inmediata.</p>
-                <h2 class="font-serif-cormorant text-6xl font-bold uppercase tracking-tighter mb-8">PROTECCIÓN TOTAL
-                    24/7.</h2>
-                <p class="text-text-metallic text-lg mb-12 max-w-lg leading-relaxed">
-                    Nuestra guardia técnica penal no descansa. Si usted o su empresa enfrentan una urgencia legal, cada
-                    minuto cuenta.
+        <div class="relative z-10 container mx-auto grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+            <!-- Left Side: Why GPD -->
+            <div data-aos="fade">
+                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">autoridad técnica.
                 </p>
-                <div class="flex flex-col gap-6 mb-12">
-                    <div>
-                        <p class="text-[10px] tracking-widest uppercase text-text-metallic mb-1">Central La Plata</p>
-                        <a href="tel:+"
-                            class="font-serif-cormorant text-3xl text-cold-white hover:text-border-bronze transition-colors tracking-widest">(310)
-                            557-1700</a>
+                <h2 class="font-serif-cormorant text-5xl md:text-7xl font-bold uppercase tracking-tighter mb-12">POR QUÉ
+                    ELEGIR GPD.</h2>
+
+                <div class="space-y-10">
+                    <div class="flex gap-6 items-start">
+                        <div class="text-border-bronze mt-1">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">Ex-Magistratura</h4>
+                            <p class="text-text-metallic text-sm leading-relaxed">Nuestra experiencia desde el estrado
+                                nos otorga una visión única que otros abogados simplemente no poseen.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start">
+                        <div class="text-border-bronze mt-1">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">Respuesta Inmediata</h4>
+                            <p class="text-text-metallic text-sm leading-relaxed">Guardia técnica penal activa las 24
+                                horas para intervenciones críticas en todo el país.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start">
+                        <div class="text-border-bronze mt-1">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">30+ Años de Éxito</h4>
+                            <p class="text-text-metallic text-sm leading-relaxed">Tres décadas liderando causas
+                                complejas de derecho penal económico y crímenes federales.</p>
+                        </div>
                     </div>
                 </div>
-                <a href="contacto.html" class="hero-cta font-sans-inter">Agendar Consulta Presencial</a>
             </div>
 
-            <!-- Right: Image with Gradient Blending -->
-            <div class="md:w-1/2 relative" data-aos="fade-left">
-                <div class="relative h-[500px] w-full group">
-                    <!-- Image -->
-                    <img src="media/mapa_la_plata.jpg" class="w-full h-full object-cover grayscale opacity-60"
-                        alt="Mapa La Plata">
-                    <!-- Blending Gradients -->
-                    <div class="absolute inset-0 bg-gradient-to-r from-deep-black via-transparent to-transparent"></div>
-                    <div class="absolute inset-0 bg-gradient-to-l from-deep-black via-transparent to-transparent"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent"></div>
-                    <div class="absolute inset-0 bg-gradient-to-b from-deep-black via-transparent to-transparent"></div>
-                </div>
+            <!-- Right Side: Conversion Form -->
+            <div class="bg-anthracite/80 backdrop-blur-sm p-12 border border-white/5" data-aos="fade">
+                <h3 class="font-serif-cormorant text-4xl text-white mb-8 tracking-tighter uppercase font-bold">CONTACT
+                    US</h3>
+                <p class="text-text-metallic text-sm mb-10 leading-relaxed font-light italic">
+                    Si usted o un ser querido necesita asistencia, contáctenos de la forma más conveniente para usted,
+                    ya sea llamando al <span class="text-border-bronze font-bold">(310) 557-1700</span> o completando el
+                    formulario.
+                </p>
+                <form action="#" class="space-y-6">
+                    <input type="text" placeholder="Full Name *"
+                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
+                    <input type="tel" placeholder="Phone Number *"
+                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
+                    <input type="email" placeholder="Email *"
+                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
+                    <select class="w-full bg-white text-deep-black p-4 text-sm outline-none">
+                        <option value="">Are You A New Client? *</option>
+                        <option value="yes">Sí</option>
+                        <option value="no">No</option>
+                    </select>
+                    <button type="submit" class="hero-cta w-full py-5 text-sm tracking-[0.3em]">ENVIAR CONSULTA</button>
+                </form>
             </div>
         </div>
     </section>
+
+    <script>
+        // Simple Parallax Effect
+        window.addEventListener('scroll', () => {
+            const parallax = document.getElementById('parallax-map');
+            let scrollPosition = window.pageYOffset;
+            parallax.style.transform = 'translateY(' + (scrollPosition * 0.1 - 10) + '%)';
+        });
+    </script>
 
     <!-- Footer Section: Stein & Markus Inspired -->
     <footer id="contacto" class="footer-spacious">
