@@ -339,104 +339,130 @@
     </section>
 
     <!-- Section: Contacto Home -->
-    <section
-        class="relative py-48 px-[8%] overflow-hidden border-t border-white border-opacity-5 flex items-center justify-center">
-        <!-- Parallax Background Image -->
-        <div class="absolute inset-0 z-0 overflow-hidden">
-            <img src="media/mapa_la_plata.jpg"
-                class="w-full h-[120%] object-cover grayscale opacity-20 transition-transform duration-700 pointer-events-none"
-                style="transform: translateY(-10%);" id="parallax-map" alt="Mapa La Plata">
-            <!-- Semi-transparent Overlay -->
-            <div class="absolute inset-0 bg-deep-black opacity-40"></div>
-        </div>
+    <section class="relative py-32 px-[8%] border-t border-white border-opacity-5 bg-deep-black">
+        <div class="relative z-10 container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
 
-        <div class="relative z-10 container mx-auto grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
-            <!-- Left Side: Why GPD -->
-            <div data-aos="fade">
-                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">autoridad técnica.
-                </p>
-                <h2 class="font-serif-cormorant text-5xl md:text-7xl font-bold uppercase tracking-tighter mb-12">POR QUÉ
-                    ELEGIR GPD.</h2>
+            <!-- Left Side: Clickable Map with Parallax -->
+            <div data-aos="fade"
+                class="order-2 lg:order-1 relative group rounded-sm border border-white/10 w-full h-[400px] lg:h-[650px] overflow-hidden">
+                <a href="contacto.html" class="block w-full h-full relative">
+                    <!-- Parallax Map Image -->
+                    <img src="media/mapa_la_plata.jpg"
+                        class="w-full h-[120%] object-cover grayscale opacity-60 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105"
+                        style="transform: translateY(-10%); transform-origin: center;" id="parallax-map"
+                        alt="Mapa Sede Central La Plata">
 
-                <div class="space-y-10">
-                    <div class="flex gap-6 items-start">
-                        <div class="text-border-bronze mt-1">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">Ex-Magistratura</h4>
-                            <p class="text-text-metallic text-sm leading-relaxed">Nuestra experiencia desde el estrado
-                                nos otorga una visión única que otros abogados simplemente no poseen.</p>
+                    <!-- Overlay text -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-deep-black via-deep-black/30 to-transparent flex flex-col justify-end p-8 transition-colors duration-500 group-hover:from-deep-black/80">
+                        <div
+                            class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3
+                                class="font-serif-cormorant text-3xl md:text-4xl text-white mb-2 tracking-tighter shadow-black drop-shadow-md">
+                                Sede Central La Plata</h3>
+                            <p
+                                class="font-sans-inter text-[10px] tracking-[0.3em] uppercase text-border-bronze flex items-center gap-3 font-bold">
+                                Abrir Mapa Interactivo
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </p>
                         </div>
                     </div>
-
-                    <div class="flex gap-6 items-start">
-                        <div class="text-border-bronze mt-1">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">Respuesta Inmediata</h4>
-                            <p class="text-text-metallic text-sm leading-relaxed">Guardia técnica penal activa las 24
-                                horas para intervenciones críticas en todo el país.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex gap-6 items-start">
-                        <div class="text-border-bronze mt-1">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4 class="font-serif-cormorant text-2xl text-white mb-2">30+ Años de Éxito</h4>
-                            <p class="text-text-metallic text-sm leading-relaxed">Tres décadas liderando causas
-                                complejas de derecho penal económico y crímenes federales.</p>
-                        </div>
-                    </div>
-                </div>
+                </a>
             </div>
 
-            <!-- Right Side: Conversion Form -->
-            <div class="bg-anthracite/80 backdrop-blur-sm p-12 border border-white/5" data-aos="fade">
-                <h3 class="font-serif-cormorant text-4xl text-white mb-8 tracking-tighter uppercase font-bold">CONTACT
-                    US</h3>
-                <p class="text-text-metallic text-sm mb-10 leading-relaxed font-light italic">
-                    Si usted o un ser querido necesita asistencia, contáctenos de la forma más conveniente para usted,
-                    ya sea llamando al <span class="text-border-bronze font-bold">(310) 557-1700</span> o completando el
-                    formulario.
+            <!-- Right Side: Conversion Form (Dark Premium) -->
+            <div class="order-1 lg:order-2" data-aos="fade">
+                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respuesta
+                    inmediata.</p>
+                <h3
+                    class="font-serif-cormorant text-5xl md:text-6xl text-white mb-6 tracking-tighter uppercase font-bold">
+                    ESTEMOS EN<br>CONTACTO.</h3>
+                <p class="text-text-metallic text-sm md:text-base mb-10 leading-relaxed font-light italic">
+                    Si usted o un ser querido necesita asistencia, contáctenos de la forma más conveniente, ya sea
+                    llamando al <a href="tel:+"
+                        class="text-border-bronze font-bold hover:text-white transition-colors">(310) 557-1700</a> o
+                    completando el formulario. <span class="text-white/50 text-xs not-italic block mt-2">* Todos los
+                        campos son obligatorios.</span>
                 </p>
+
                 <form action="#" class="space-y-6">
-                    <input type="text" placeholder="Full Name *"
-                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
-                    <input type="tel" placeholder="Phone Number *"
-                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
-                    <input type="email" placeholder="Email *"
-                        class="w-full bg-white text-deep-black p-4 text-sm outline-none">
-                    <select class="w-full bg-white text-deep-black p-4 text-sm outline-none">
-                        <option value="">Are You A New Client? *</option>
-                        <option value="yes">Sí</option>
-                        <option value="no">No</option>
-                    </select>
-                    <button type="submit" class="hero-cta w-full py-5 text-sm tracking-[0.3em]">ENVIAR CONSULTA</button>
+                    <div class="grid grid-cols-1 gap-6">
+                        <div class="relative">
+                            <input type="text" id="form-name" placeholder=" " required
+                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                            <label for="form-name"
+                                class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Nombre
+                                Completo *</label>
+                        </div>
+
+                        <div class="relative">
+                            <input type="tel" id="form-phone" placeholder=" " required
+                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                            <label for="form-phone"
+                                class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Número
+                                de Teléfono *</label>
+                        </div>
+
+                        <div class="relative">
+                            <input type="email" id="form-email" placeholder=" " required
+                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                            <label for="form-email"
+                                class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Correo
+                                Electrónico *</label>
+                        </div>
+
+                        <div
+                            class="relative bg-anthracite border border-white/10 focus-within:border-border-bronze transition-colors">
+                            <label
+                                class="absolute left-5 top-2 text-[9px] uppercase tracking-widest text-text-metallic pointer-events-none z-10">¿Es
+                                un cliente nuevo? *</label>
+                            <select required
+                                class="w-full bg-transparent text-white p-5 pt-7 text-sm outline-none appearance-none cursor-pointer relative z-20">
+                                <option value="" disabled selected class="bg-anthracite text-white/50">Seleccione una
+                                    opción</option>
+                                <option value="si" class="bg-anthracite">Sí, soy un cliente nuevo</option>
+                                <option value="no" class="bg-anthracite">No, ya soy cliente</option>
+                            </select>
+                            <div
+                                class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-5 text-text-metallic z-10">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-6 mt-4 text-[11px] tracking-[0.3em] font-sans-inter uppercase font-bold bg-accent-burgundy text-white hover:bg-white hover:text-deep-black transition-colors duration-300 border border-transparent hover:border-white shadow-[0_0_20px_rgba(140,24,42,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.4)]">
+                        ENVIAR CONSULTA
+                    </button>
+                    <!-- <button type="submit" class="hero-cta w-full py-6 mt-4 text-[11px] tracking-[0.3em]">ENVIAR CONSULTA</button> -->
                 </form>
             </div>
         </div>
     </section>
 
     <script>
-        // Simple Parallax Effect
+        // Image Parallax Effect (Left Column Map)
         window.addEventListener('scroll', () => {
             const parallax = document.getElementById('parallax-map');
-            let scrollPosition = window.pageYOffset;
-            parallax.style.transform = 'translateY(' + (scrollPosition * 0.1 - 10) + '%)';
+            if (parallax) {
+                // Calculate position relative to viewport
+                const rect = parallax.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+
+                // Only animate if the element is in or near the viewport
+                if (rect.top < windowHeight && rect.bottom > 0) {
+                    // Calculate a percentage based on position in viewport
+                    const scrollPercent = (rect.top / windowHeight);
+                    // Map it from roughly -15% to +5% for subtle movement
+                    parallax.style.transform = `translateY(${scrollPercent * 15 - 15}%)`;
+                }
+            }
         });
     </script>
 
