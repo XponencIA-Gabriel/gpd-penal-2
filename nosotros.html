@@ -69,36 +69,55 @@
         </div>
     </header>
 
-    <!-- Hero Section con la imagen "Justicia" de Rogelio Yrurtia -->
-    <section class="relative h-[60vh] overflow-hidden bg-deep-black">
-        <img src="upscaled/justicia_irurtia.jpg"
-            class="w-full h-full object-contain object-center grayscale opacity-50 hero-img-filter"
-            alt="Justicia - Rogelio Yrurtia">
-        <div class="absolute inset-0 bg-gradient-to-t from-deep-black/60 via-transparent to-transparent"></div>
-        <div class="absolute bottom-16 left-[8%] z-10">
-            <h1 class="font-serif-cormorant text-5xl md:text-7xl font-bold uppercase tracking-tighter text-cold-white">
-                Nuestra Identidad.
-            </h1>
+    <!-- Unified Hero / Manifiesto Section -->
+    <section class="relative pt-64 pb-32 overflow-hidden bg-fixed bg-cover bg-center"
+        style="background-image: url('upscaled/justicia_irurtia.jpg');">
+        <div class="absolute inset-0 bg-gradient-to-b from-deep-black/70 via-deep-black/95 to-deep-black"></div>
+        <div class="bg-watermark right-[-5%] top-1/2 -translate-y-1/2 opacity-[0.03] z-0 pointer-events-none absolute">
+            gpd.</div>
+
+        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-[8%] gap-16">
+            <!-- Left Side text -->
+            <div class="w-full lg:w-[50%]" data-aos="fade">
+                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">trayectoria ex
+                    magistratura.</p>
+                <h1
+                    class="font-serif-cormorant text-5xl md:text-7xl font-bold uppercase tracking-tighter text-cold-white mb-6 leading-tight">
+                    Nuestra Identidad.
+                </h1>
+
+                <div class="relative w-full h-[30px] -mt-[15px] mb-[15px] group cursor-pointer z-20">
+                    <div
+                        class="absolute left-0 top-1/2 -translate-y-1/2 h-[2px] w-[80%] group-hover:w-[95%] transition-all duration-700">
+                        <div
+                            class="absolute left-0 top-0 h-full w-full bg-border-bronze opacity-60 group-hover:opacity-100 group-hover:bg-accent-burgundy group-hover:shadow-[0_0_15px_rgba(140,24,42,0.8)] transition-all duration-700 animate-draw-h">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose max-w-2xl mt-8">
+                    Fundada por ex magistrados con más de 30 años en la cúspide del sistema penal, GPD no es un estudio
+                    tradicional. Somos una unidad de élite diseñada para resolver conflictos de alta complejidad
+                    jurídica
+                    donde el margen de error es inexistente.
+                </p>
+            </div>
+
+            <!-- Right Side Image Box -->
+            <div class="w-full lg:w-[45%] relative" data-aos="fade">
+                <div class="relative aspect-[3/4] w-full max-w-sm mx-auto">
+                    <!-- Animated Golden Line Inside Image -->
+                    <div class="absolute left-4 top-4 w-[1px] bg-border-bronze animate-draw-v z-20 h-[50%] opacity-80">
+                    </div>
+                    <img src="upscaled/justicia_irurtia.jpg"
+                        class="w-full h-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-white/5 grayscale relative z-10 hover:-translate-y-2 hover:scale-[1.02] transition-transform duration-700"
+                        alt="Justicia - Rogelio Yrurtia">
+                </div>
+            </div>
         </div>
     </section>
 
-    <main class="py-32">
-        <section id="filosofia" class="block-manifiesto px-[8%] mb-40 relative">
-            <div class="bg-watermark right-[-5%] top-1/2 -translate-y-1/2 opacity-[0.03] z-0 pointer-events-none">gpd.
-            </div>
-            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 relative z-10">
-                trayectoria ex
-                magistratura.</p>
-            <h1
-                class="font-serif-cormorant text-6xl md:text-8xl font-bold uppercase tracking-tighter mb-12 relative z-10">
-                SOMOS
-                AUTORIDAD EN EL FUERO.</h1>
-            <p class="text-text-metallic text-2xl md:text-3xl max-w-4xl font-light leading-relaxed relative z-10">
-                Fundada por ex magistrados con más de 30 años en la cúspide del sistema penal, GPD no es un estudio
-                tradicional. Somos una unidad de élite diseñada para resolver conflictos de alta complejidad jurídica
-                donde el margen de error es inexistente.
-            </p>
-        </section>
+    <main class="py-16">
 
         <!-- Dynamic Partners (Reusing from index but expanded) -->
         <section id="socios"
