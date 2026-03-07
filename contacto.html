@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | GPD. Legal</title>
+    <!-- External CSS Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;700&family=Roboto+Mono:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS with Custom Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-black': '#0F0F12',
+                        'anthracite': '#1C1F26',
+                        'cold-white': '#F2F2F2',
+                        'accent-burgundy': '#8C182A',
+                        'border-bronze': '#A68942',
+                        'text-metallic': '#A6ABB6',
+                    },
+                    fontFamily: {
+                        'serif-cormorant': ['Cormorant Garamond', 'serif'],
+                        'sans-inter': ['Inter', 'sans-serif'],
+                        'mono-roboto': ['Roboto Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-deep-black text-cold-white font-sans-inter overflow-x-hidden pt-24">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
+        <div class="flex justify-between items-center h-24">
+            <div class="pl-[8%] flex items-center">
+                <a href="index.html" class="font-serif-cormorant text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
+            </div>
+            <nav
+                class="hidden lg:flex items-center space-x-10 text-[11px] tracking-[0.2em] font-sans-inter uppercase font-medium text-text-metallic">
+                <a href="index.html" class="hover:text-cold-white transition-colors">Inicio</a>
+                <a href="nosotros.html" class="hover:text-cold-white transition-colors">Sobre Nosotros</a>
+                <a href="areas.html" class="hover:text-cold-white transition-colors">Áreas</a>
+                <a href="testimonios.html" class="hover:text-cold-white transition-colors">Testimonios</a>
+                <a href="contacto.html"
+                    class="text-cold-white transition-colors underline decoration-accent-burgundy underline-offset-8">Contacto</a>
+            </nav>
+            <div class="nav-cta-box h-full px-10 flex flex-col justify-center text-center">
+                <p class="text-[9px] tracking-widest uppercase text-text-metallic mb-1">Llamá para una consulta
+                    confidencial</p>
+                <a href="tel:+"
+                    class="font-serif-cormorant text-2xl text-cold-white hover:text-border-bronze transition-colors tracking-widest">(310)
+                    557-1700</a>
+                <p class="text-[8px] tracking-[0.3em] uppercase text-border-bronze mt-1 font-bold">Disponible las 24hs
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-32">
+        <!-- Contact Intro -->
+        <section class="px-[8%] mb-32" data-aos="fade">
+            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">asistencia técnica
+                presencial.</p>
+            <h1 class="font-serif-cormorant text-6xl md:text-8xl font-bold uppercase tracking-tighter leading-none">
+                ESTEMOS EN<br>CONTACTO.</h1>
+        </section>
+
+        <!-- Form & Info Section -->
+        <section class="px-[8%] mb-40">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24">
+                <!-- Left: Form -->
+                <div data-aos="fade-up">
+                    <h3 class="font-serif-cormorant text-3xl mb-12 text-border-bronze">Envíe su Consulta Confidencial
+                    </h3>
+                    <form action="#" class="space-y-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-[10px] uppercase tracking-widest text-text-metallic">Nombre
+                                    Completo</label>
+                                <input type="text"
+                                    class="bg-anthracite border border-white border-opacity-10 p-4 text-cold-white focus:border-border-bronze outline-none transition-all">
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-[10px] uppercase tracking-widest text-text-metallic">Correo
+                                    Electrónico</label>
+                                <input type="email"
+                                    class="bg-anthracite border border-white border-opacity-10 p-4 text-cold-white focus:border-border-bronze outline-none transition-all">
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-[10px] uppercase tracking-widest text-text-metallic">Asunto /
+                                Urgencia</label>
+                            <input type="text"
+                                class="bg-anthracite border border-white border-opacity-10 p-4 text-cold-white focus:border-border-bronze outline-none transition-all">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-[10px] uppercase tracking-widest text-text-metallic">Mensaje</label>
+                            <textarea rows="6"
+                                class="bg-anthracite border border-white border-opacity-10 p-4 text-cold-white focus:border-border-bronze outline-none transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="hero-cta w-full py-6">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <!-- Right: Details -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="font-serif-cormorant text-3xl mb-12 text-border-bronze">Oficinas Centrales</h3>
+                    <div class="space-y-12">
+                        <div>
+                            <h4
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                Sede La Plata</h4>
+                            <p class="text-text-metallic text-sm leading-loose tracking-widest">
+                                Calle Ficticia 1234, PB<br>
+                                Plaza Moreno, La Plata<br>
+                                Buenos Aires, AR 1900
+                            </p>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                Horarios de Atención</h4>
+                            <p class="text-text-metallic text-sm leading-loose tracking-widest uppercase">
+                                Presencial: Lunes a Viernes 09:00 - 18:00<br>
+                                <span class="text-border-bronze font-bold">Urgencias Penales: 24 Horas / 365 Días</span>
+                            </p>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                Contacto Directo</h4>
+                            <a href="tel:+"
+                                class="font-serif-cormorant text-4xl text-cold-white hover:text-border-bronze transition-colors tracking-tighter">(310)
+                                557-1700</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Map Section -->
+        <section
+            class="h-[600px] w-full border-y border-white border-opacity-5 grayscale transition-all duration-700 hover:grayscale-0 relative overflow-hidden"
+            data-aos="fade">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.325997973!2d-57.95598168476176!3d-34.9213876806782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e62b1f00e405%3A0xd49692994f31c23!2sPlaza%20Moreno!5e0!3m2!1ses-419!2sar!4v1709760000000!5m2!1ses-419!2sar"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <!-- Map Overlay for Aesthetic Blend -->
+            <div
+                class="absolute inset-0 pointer-events-none bg-gradient-to-t from-deep-black to-transparent opacity-20">
+            </div>
+            <div
+                class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-deep-black to-transparent pointer-events-none">
+            </div>
+            <div
+                class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-deep-black to-transparent pointer-events-none">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section: Stein & Markus Inspired -->
+    <footer class="footer-spacious">
+        <img src="upscaled/imagen_2.jpg" class="footer-bg-img" alt="Branding Background">
+        <div class="footer-overlay-gradient"></div>
+
+        <!-- Top Right Navigation Toggle -->
+        <a href="#" class="btn-top">Top</a>
+
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-12 items-start py-10">
+            <!-- Left Header / Logo / Contact -->
+            <div class="md:col-span-4">
+                <h2 class="font-serif-cormorant text-4xl text-white font-bold tracking-tighter mb-10 leading-none">
+                    <span class="text-[10px] block font-sans-inter tracking-[0.4em] text-border-bronze mb-2">UNIDAD DE
+                        ÉLITE PENAL</span>
+                    GPD.
+                </h2>
+
+                <div class="mb-10">
+                    <p class="text-[10px] tracking-widest uppercase text-text-metallic mb-2">Contacto Directo</p>
+                    <a href="tel:+"
+                        class="font-serif-cormorant text-5xl text-white hover:text-border-bronze transition-colors">(310)
+                        557-1700</a>
+                </div>
+
+                <div class="flex space-x-6 text-xl text-border-bronze">
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Links Column -->
+            <div class="md:col-span-2">
+                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Enlaces
+                </h4>
+                <ul class="space-y-4 font-sans-inter text-text-metallic text-xs uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-border-bronze transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="hover:text-border-bronze transition-colors">Sobre Nosotros</a>
+                    </li>
+                    <li><a href="areas.html" class="hover:text-border-bronze transition-colors">Áreas</a></li>
+                    <li><a href="testimonios.html" class="hover:text-border-bronze transition-colors">Testimonios</a>
+                    </li>
+                    <li><a href="contacto.html" class="hover:text-border-bronze transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Location Column -->
+            <div class="md:col-span-6">
+                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Sede
+                    Central La Plata</h4>
+                <div class="text-text-metallic text-xs leading-loose tracking-widest mb-6">
+                    <p>Calle Ficticia 1234, PB</p>
+                    <p>Plaza Moreno, La Plata</p>
+                    <p>Buenos Aires, AR 1900</p>
+                </div>
+                <a href="#"
+                    class="text-border-bronze text-[10px] uppercase font-bold tracking-widest hover:text-white transition-colors">Mapa
+                    & Direcciones</a>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div
+            class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
+            <p>&copy; 2026 GPD PENAL. TODOS LOS DERECHOS RESERVADOS.</p>
+            <div class="flex space-x-12 mt-6 md:mt-0">
+                <a href="#" class="hover:text-white">Aviso Legal</a>
+                <a href="#" class="hover:text-white">Protocolo de Crisis</a>
+                <a href="#" class="hover:text-white">Políticas de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true });
+    </script>
+
+    <!-- ========================================== -->
+    <!-- WIDGET WHATSAPP GDP (ESTILO BOUTIQUE)      -->
+    <!-- ========================================== -->
+
+    <!-- Botón Flotante (El que se ve siempre) -->
+    <button id="wa-toggle"
+        class="fixed bottom-6 right-6 w-14 h-14 bg-[#A68942] rounded-full flex items-center justify-center shadow-[0_4px_20px_rgba(166,137,66,0.3)] z-50 hover:scale-105 transition-transform duration-300">
+        <!-- Ícono de WhatsApp en Negro -->
+        <svg class="w-8 h-8 text-[#0F0F12]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M12.01 2.005c-5.46 0-9.89 4.43-9.89 9.89 0 1.74.46 3.42 1.32 4.93L2 21.925l5.24-1.4c1.46.79 3.1 1.21 4.77 1.21 5.46 0 9.89-4.43 9.89-9.89 0-5.46-4.43-9.89-9.89-9.89zm5.73 14.16c-.24.68-1.38 1.25-1.95 1.34-.52.08-1.18.15-3.53-.82-2.83-1.17-4.66-4.11-4.8-4.3-.14-.19-1.15-1.53-1.15-2.92 0-1.39.72-2.07.98-2.36.26-.29.56-.36.75-.36.19 0 .38 0 .54.01.17.01.4-.06.63.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.15.17-.31.36-.45.5-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.19 1.06 2.18 1.39 2.49 1.54.31.15.5.12.68-.06.18-.18.79-.92.99-1.24.2-.31.4-.26.68-.15.28.11 1.78.84 2.08.99.3.15.5.23.58.36.08.13.08.76-.16 1.44z" />
+        </svg>
+    </button>
+
+    <!-- Caja de Chat (Oculta por defecto) -->
+    <div id="wa-box"
+        class="fixed bottom-24 right-6 w-[340px] bg-[#1C1F26] rounded-xl shadow-2xl z-50 flex flex-col hidden border border-[#A68942]/30 overflow-hidden font-sans transition-all duration-300 transform origin-bottom-right">
+
+        <!-- Encabezado Dorado -->
+        <div class="bg-[#A68942] p-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Avatar del Estudio -->
+                <div
+                    class="w-10 h-10 bg-[#0F0F12] rounded-full flex items-center justify-center text-[#F2F2F2] font-serif font-bold text-sm tracking-wider">
+                    GDP
+                </div>
+                <div class="text-[#0F0F12]">
+                    <p class="font-bold text-base leading-tight">Dirección Técnica</p>
+                    <p class="text-xs font-medium opacity-80">Línea de Urgencia Penal</p>
+                </div>
+            </div>
+            <!-- Botón Cerrar -->
+            <button id="wa-close" class="text-[#0F0F12] hover:opacity-70 transition-opacity">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Área de Mensajes (Fondo Negro) -->
+        <div class="p-4 bg-[#0F0F12] h-48 overflow-y-auto flex flex-col justify-end">
+            <!-- Burbuja del Estudio -->
+            <div
+                class="bg-[#1C1F26] text-[#F2F2F2] text-sm p-3 rounded-lg rounded-tl-none inline-block max-w-[85%] border border-[#A68942]/20 shadow-md">
+                <p class="font-semibold text-[#A68942] mb-1 text-xs">GDP & Asociados</p>
+                <p>Comuníquese directamente con los socios. ¿Cuál es su urgencia legal?</p>
+                <p class="text-[10px] text-gray-500 mt-2 text-right">Ahora</p>
+            </div>
+        </div>
+
+        <!-- Zona de Input para el Cliente -->
+        <div class="p-3 bg-[#1C1F26] flex gap-2 border-t border-[#A68942]/20 items-center">
+            <input type="text" id="wa-input" placeholder="Escriba su consulta aquí..."
+                class="flex-1 bg-[#0F0F12] text-[#F2F2F2] text-sm rounded-full px-4 py-3 outline-none border border-[#A68942]/30 focus:border-[#A68942] placeholder-gray-500 transition-colors">
+            <!-- Botón Enviar -->
+            <button id="wa-send"
+                class="bg-[#A68942] w-11 h-11 rounded-full flex items-center justify-center text-[#0F0F12] hover:bg-white transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                </svg>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Script de Funcionalidad -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const waToggle = document.getElementById('wa-toggle');
+            const waBox = document.getElementById('wa-box');
+            const waClose = document.getElementById('wa-close');
+            const waSend = document.getElementById('wa-send');
+            const waInput = document.getElementById('wa-input');
+
+            // === CONFIGURACIÓN DE TU NÚMERO ===
+            const phoneNumber = '5491100000000';
+
+            // Abrir/Cerrar la caja
+            waToggle.addEventListener('click', () => {
+                waBox.classList.toggle('hidden');
+                if (!waBox.classList.contains('hidden')) {
+                    setTimeout(() => waInput.focus(), 100);
+                }
+            });
+
+            waClose.addEventListener('click', () => {
+                waBox.classList.add('hidden');
+            });
+
+            // Función para enviar a WhatsApp
+            function sendMessage() {
+                const text = waInput.value.trim();
+                if (text === '') return;
+
+                const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+                window.open(url, '_blank');
+
+                waInput.value = '';
+                waBox.classList.add('hidden');
+            }
+
+            waSend.addEventListener('click', sendMessage);
+
+            waInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    sendMessage();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
