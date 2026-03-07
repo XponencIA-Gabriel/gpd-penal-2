@@ -170,28 +170,14 @@
                 </ul>
             </div>
 
-            <!-- Locations Column 1 -->
-            <div class="md:col-span-3">
+            <!-- Location Column -->
+            <div class="md:col-span-6">
                 <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Sede
                     Central La Plata</h4>
                 <div class="text-text-metallic text-xs leading-loose tracking-widest mb-6">
                     <p>Calle Ficticia 1234, PB</p>
                     <p>Plaza Moreno, La Plata</p>
                     <p>Buenos Aires, AR 1900</p>
-                </div>
-                <a href="#"
-                    class="text-border-bronze text-[10px] uppercase font-bold tracking-widest hover:text-white transition-colors">Mapa
-                    & Direcciones</a>
-            </div>
-
-            <!-- Locations Column 2 -->
-            <div class="md:col-span-3">
-                <h4 class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-8">Buenos
-                    Aires Center</h4>
-                <div class="text-text-metallic text-xs leading-loose tracking-widest mb-6">
-                    <p>Av. Alvear 1900</p>
-                    <p>Recoleta, CABA</p>
-                    <p>Buenos Aires, AR 1014</p>
                 </div>
                 <a href="#"
                     class="text-border-bronze text-[10px] uppercase font-bold tracking-widest hover:text-white transition-colors">Mapa
@@ -214,6 +200,119 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({ duration: 1200, once: true });
+    </script>
+
+    <!-- ========================================== -->
+    <!-- WIDGET WHATSAPP GDP (ESTILO BOUTIQUE)      -->
+    <!-- ========================================== -->
+
+    <!-- Botón Flotante (El que se ve siempre) -->
+    <button id="wa-toggle"
+        class="fixed bottom-6 right-6 w-14 h-14 bg-[#A68942] rounded-full flex items-center justify-center shadow-[0_4px_20px_rgba(166,137,66,0.3)] z-50 hover:scale-105 transition-transform duration-300">
+        <!-- Ícono de WhatsApp en Negro -->
+        <svg class="w-8 h-8 text-[#0F0F12]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M12.01 2.005c-5.46 0-9.89 4.43-9.89 9.89 0 1.74.46 3.42 1.32 4.93L2 21.925l5.24-1.4c1.46.79 3.1 1.21 4.77 1.21 5.46 0 9.89-4.43 9.89-9.89 0-5.46-4.43-9.89-9.89-9.89zm5.73 14.16c-.24.68-1.38 1.25-1.95 1.34-.52.08-1.18.15-3.53-.82-2.83-1.17-4.66-4.11-4.8-4.3-.14-.19-1.15-1.53-1.15-2.92 0-1.39.72-2.07.98-2.36.26-.29.56-.36.75-.36.19 0 .38 0 .54.01.17.01.4-.06.63.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.15.17-.31.36-.45.5-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.19 1.06 2.18 1.39 2.49 1.54.31.15.5.12.68-.06.18-.18.79-.92.99-1.24.2-.31.4-.26.68-.15.28.11 1.78.84 2.08.99.3.15.5.23.58.36.08.13.08.76-.16 1.44z" />
+        </svg>
+    </button>
+
+    <!-- Caja de Chat (Oculta por defecto) -->
+    <div id="wa-box"
+        class="fixed bottom-24 right-6 w-[340px] bg-[#1C1F26] rounded-xl shadow-2xl z-50 flex flex-col hidden border border-[#A68942]/30 overflow-hidden font-sans transition-all duration-300 transform origin-bottom-right">
+
+        <!-- Encabezado Dorado -->
+        <div class="bg-[#A68942] p-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Avatar del Estudio -->
+                <div
+                    class="w-10 h-10 bg-[#0F0F12] rounded-full flex items-center justify-center text-[#F2F2F2] font-serif font-bold text-sm tracking-wider">
+                    GDP
+                </div>
+                <div class="text-[#0F0F12]">
+                    <p class="font-bold text-base leading-tight">Dirección Técnica</p>
+                    <p class="text-xs font-medium opacity-80">Línea de Urgencia Penal</p>
+                </div>
+            </div>
+            <!-- Botón Cerrar -->
+            <button id="wa-close" class="text-[#0F0F12] hover:opacity-70 transition-opacity">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Área de Mensajes (Fondo Negro) -->
+        <div class="p-4 bg-[#0F0F12] h-48 overflow-y-auto flex flex-col justify-end">
+            <!-- Burbuja del Estudio -->
+            <div
+                class="bg-[#1C1F26] text-[#F2F2F2] text-sm p-3 rounded-lg rounded-tl-none inline-block max-w-[85%] border border-[#A68942]/20 shadow-md">
+                <p class="font-semibold text-[#A68942] mb-1 text-xs">GDP & Asociados</p>
+                <p>Comuníquese directamente con los socios. ¿Cuál es su urgencia legal?</p>
+                <p class="text-[10px] text-gray-500 mt-2 text-right">Ahora</p>
+            </div>
+        </div>
+
+        <!-- Zona de Input para el Cliente -->
+        <div class="p-3 bg-[#1C1F26] flex gap-2 border-t border-[#A68942]/20 items-center">
+            <input type="text" id="wa-input" placeholder="Escriba su consulta aquí..."
+                class="flex-1 bg-[#0F0F12] text-[#F2F2F2] text-sm rounded-full px-4 py-3 outline-none border border-[#A68942]/30 focus:border-[#A68942] placeholder-gray-500 transition-colors">
+            <!-- Botón Enviar -->
+            <button id="wa-send"
+                class="bg-[#A68942] w-11 h-11 rounded-full flex items-center justify-center text-[#0F0F12] hover:bg-white transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                </svg>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Script de Funcionalidad -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const waToggle = document.getElementById('wa-toggle');
+            const waBox = document.getElementById('wa-box');
+            const waClose = document.getElementById('wa-close');
+            const waSend = document.getElementById('wa-send');
+            const waInput = document.getElementById('wa-input');
+
+            // === CONFIGURACIÓN DE TU NÚMERO ===
+            const phoneNumber = '5491100000000';
+
+            // Abrir/Cerrar la caja
+            waToggle.addEventListener('click', () => {
+                waBox.classList.toggle('hidden');
+                if (!waBox.classList.contains('hidden')) {
+                    setTimeout(() => waInput.focus(), 100);
+                }
+            });
+
+            waClose.addEventListener('click', () => {
+                waBox.classList.add('hidden');
+            });
+
+            // Función para enviar a WhatsApp
+            function sendMessage() {
+                const text = waInput.value.trim();
+                if (text === '') return;
+
+                const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+                window.open(url, '_blank');
+
+                waInput.value = '';
+                waBox.classList.add('hidden');
+            }
+
+            waSend.addEventListener('click', sendMessage);
+
+            waInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    sendMessage();
+                }
+            });
+        });
     </script>
 </body>
 

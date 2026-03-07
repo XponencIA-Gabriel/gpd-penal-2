@@ -61,13 +61,15 @@ h6,
 .hero-cta {
     position: relative;
     overflow: hidden;
-    padding: 16px 36px;
+    padding: 20px 48px;
+    /* Increased from 16x36 */
     background: #8C182A;
     color: #F2F2F2;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.2em;
-    font-size: 11px;
+    font-size: 13px;
+    /* Increased from 11px */
     display: inline-flex;
     align-items: center;
     justify-content: center;
