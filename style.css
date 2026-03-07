@@ -116,9 +116,11 @@ h6,
 .footer-spacious {
     position: relative;
     padding: 120px 8% 60px 8%;
-    color: #F2F2F2;
+    color: var(--color-cold-white);
+    background-color: var(--color-deep-black);
+    /* Fallback */
     overflow: hidden;
-    background: #0a111a;
+    border-top: 5px solid var(--color-accent-burgundy);
 }
 
 .footer-bg-img {

@@ -339,42 +339,41 @@
     </section>
 
     <!-- Section: Contacto Home -->
-    <section class="relative py-32 px-[8%] border-t border-white border-opacity-5 bg-deep-black">
-        <div class="relative z-10 container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+    <section class="relative bg-deep-black min-h-[700px] flex items-center py-32">
+        <!-- Parallax Map Background fading to right -->
+        <div class="absolute inset-y-0 left-0 w-full lg:w-[65%] z-0" data-aos="fade">
+            <a href="contacto.html" class="block w-full h-full relative group overflow-hidden">
+                <img src="media/mapa_la_plata.jpg"
+                    class="w-full h-[120%] object-cover grayscale opacity-30 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-70 group-hover:scale-[1.03]"
+                    style="transform: translateY(-10%);" id="parallax-map" alt="Abrir Mapa Interactivo">
 
-            <!-- Left Side: Clickable Map with Parallax -->
-            <div data-aos="fade"
-                class="order-2 lg:order-1 relative group rounded-sm border border-white/10 w-full h-[400px] lg:h-[650px] overflow-hidden">
-                <a href="contacto.html" class="block w-full h-full relative">
-                    <!-- Parallax Map Image -->
-                    <img src="media/mapa_la_plata.jpg"
-                        class="w-full h-[120%] object-cover grayscale opacity-60 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105"
-                        style="transform: translateY(-10%); transform-origin: center;" id="parallax-map"
-                        alt="Mapa Sede Central La Plata">
+                <!-- Gradients for blending into the background -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-transparent via-deep-black/60 to-deep-black pointer-events-none">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-deep-black pointer-events-none opacity-90">
+                </div>
 
-                    <!-- Overlay text -->
-                    <div
-                        class="absolute inset-0 bg-gradient-to-t from-deep-black via-deep-black/30 to-transparent flex flex-col justify-end p-8 transition-colors duration-500 group-hover:from-deep-black/80">
-                        <div
-                            class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                            <h3
-                                class="font-serif-cormorant text-3xl md:text-4xl text-white mb-2 tracking-tighter shadow-black drop-shadow-md">
-                                Sede Central La Plata</h3>
-                            <p
-                                class="font-sans-inter text-[10px] tracking-[0.3em] uppercase text-border-bronze flex items-center gap-3 font-bold">
-                                Abrir Mapa Interactivo
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                                </svg>
-                            </p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+                <!-- Text Overlay -->
+                <div
+                    class="absolute inset-0 flex items-center justify-center lg:justify-start lg:pl-[15%] transition-transform duration-500 group-hover:translate-x-2">
+                    <p
+                        class="font-sans-inter text-[11px] md:text-sm tracking-[0.4em] uppercase text-border-bronze flex items-center gap-4 font-bold px-8 py-4 bg-deep-black/60 backdrop-blur-md shadow-2xl border border-white/5 group-hover:bg-deep-black/80 transition-colors">
+                        Abrir Mapa Interactivo
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </p>
+                </div>
+            </a>
+        </div>
 
+        <div class="relative z-10 container mx-auto px-[8%] flex justify-end">
             <!-- Right Side: Conversion Form (Dark Premium) -->
-            <div class="order-1 lg:order-2" data-aos="fade">
+            <div class="w-full lg:w-[45%] bg-anthracite/95 backdrop-blur-xl p-10 lg:p-12 shadow-2xl border-l-4 border-accent-burgundy"
+                data-aos="fade">
                 <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respuesta
                     inmediata.</p>
                 <h3
@@ -384,15 +383,14 @@
                     Si usted o un ser querido necesita asistencia, contáctenos de la forma más conveniente, ya sea
                     llamando al <a href="tel:+"
                         class="text-border-bronze font-bold hover:text-white transition-colors">(310) 557-1700</a> o
-                    completando el formulario. <span class="text-white/50 text-xs not-italic block mt-2">* Todos los
-                        campos son obligatorios.</span>
+                    completando el formulario.
                 </p>
 
                 <form action="#" class="space-y-6">
                     <div class="grid grid-cols-1 gap-6">
                         <div class="relative">
                             <input type="text" id="form-name" placeholder=" " required
-                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                                class="peer w-full bg-deep-black border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
                             <label for="form-name"
                                 class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Nombre
                                 Completo *</label>
@@ -400,7 +398,7 @@
 
                         <div class="relative">
                             <input type="tel" id="form-phone" placeholder=" " required
-                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                                class="peer w-full bg-deep-black border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
                             <label for="form-phone"
                                 class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Número
                                 de Teléfono *</label>
@@ -408,23 +406,23 @@
 
                         <div class="relative">
                             <input type="email" id="form-email" placeholder=" " required
-                                class="peer w-full bg-anthracite border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
+                                class="peer w-full bg-deep-black border border-white/10 text-white p-5 pt-7 text-sm outline-none focus:border-border-bronze transition-colors">
                             <label for="form-email"
                                 class="absolute left-5 top-4 text-[10px] uppercase tracking-widest text-text-metallic transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-[9px] peer-focus:text-border-bronze pointer-events-none">Correo
                                 Electrónico *</label>
                         </div>
 
                         <div
-                            class="relative bg-anthracite border border-white/10 focus-within:border-border-bronze transition-colors">
+                            class="relative bg-deep-black border border-white/10 focus-within:border-border-bronze transition-colors">
                             <label
                                 class="absolute left-5 top-2 text-[9px] uppercase tracking-widest text-text-metallic pointer-events-none z-10">¿Es
                                 un cliente nuevo? *</label>
                             <select required
                                 class="w-full bg-transparent text-white p-5 pt-7 text-sm outline-none appearance-none cursor-pointer relative z-20">
-                                <option value="" disabled selected class="bg-anthracite text-white/50">Seleccione una
+                                <option value="" disabled selected class="bg-deep-black text-white/50">Seleccione una
                                     opción</option>
-                                <option value="si" class="bg-anthracite">Sí, soy un cliente nuevo</option>
-                                <option value="no" class="bg-anthracite">No, ya soy cliente</option>
+                                <option value="si" class="bg-deep-black">Sí, soy un cliente nuevo</option>
+                                <option value="no" class="bg-deep-black">No, ya soy cliente</option>
                             </select>
                             <div
                                 class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-5 text-text-metallic z-10">
@@ -436,11 +434,8 @@
                         </div>
                     </div>
 
-                    <button type="submit"
-                        class="w-full py-6 mt-4 text-[11px] tracking-[0.3em] font-sans-inter uppercase font-bold bg-accent-burgundy text-white hover:bg-white hover:text-deep-black transition-colors duration-300 border border-transparent hover:border-white shadow-[0_0_20px_rgba(140,24,42,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.4)]">
-                        ENVIAR CONSULTA
-                    </button>
-                    <!-- <button type="submit" class="hero-cta w-full py-6 mt-4 text-[11px] tracking-[0.3em]">ENVIAR CONSULTA</button> -->
+                    <button type="submit" class="hero-cta w-full py-6 mt-6 border border-white/10">ENVIAR
+                        CONSULTA</button>
                 </form>
             </div>
         </div>
