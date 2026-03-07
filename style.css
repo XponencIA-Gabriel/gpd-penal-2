@@ -191,3 +191,18 @@ h6,
 .plaque-container:hover .overlap-line-br {
     transform: translate(15px, 15px);
 }
+
+/* ── Partners: Hover Glow ─────────────────────────── */
+.partner-name {
+    transition: text-shadow 0.4s ease, color 0.4s ease;
+}
+
+.partner-card:hover .partner-name {
+    color: #FFFFFF;
+    text-shadow: 0 0 10px rgba(242, 242, 242, 0.4), 0 0 20px rgba(140, 24, 42, 0.2);
+}
+
+.cta-margin {
+    margin-top: 3.5rem;
+    /* Increased spacing for better "air" */
+}
