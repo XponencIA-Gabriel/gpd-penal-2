@@ -107,6 +107,9 @@
                         alt="Jurídico 4">
                 </div>
             </div>
+            <!-- Custom Swiper Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
         </div>
 
         <!-- Hero Content -->
@@ -363,8 +366,22 @@
     <section class="relative py-40 overflow-hidden bg-fixed bg-cover bg-center"
         style="background-image: url('upscaled/paisaje_la_plata.jpg');">
         <div class="absolute inset-0 bg-[#0F0F12]/[0.85]"></div>
-        <div class="relative z-10 pl-[8%] pr-[8%] lg:pl-[40%] lg:pr-[8%]">
-            <div data-aos="fade">
+        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-[8%] gap-16">
+            <!-- Left Side: Overlapping Image Box -->
+            <div class="w-full lg:w-[40%] relative" data-aos="fade-right">
+                <div class="relative aspect-[3/4] w-full max-w-sm mx-auto">
+                    <!-- Animated Golden Lines Behind -->
+                    <div class="absolute -left-6 top-10 w-[1px] bg-border-bronze animate-draw-v -z-10 h-[80%]"></div>
+                    <div class="absolute -bottom-6 left-10 h-[1px] bg-border-bronze animate-draw-h -z-10 w-[80%]"></div>
+
+                    <img src="upscaled/justicia_la_plata.jpg"
+                        class="w-full h-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-white/5 grayscale hover:grayscale-0 transition-all duration-700 relative z-10"
+                        alt="Justicia La Plata">
+                </div>
+            </div>
+
+            <!-- Right Side text -->
+            <div class="w-full lg:w-[55%]" data-aos="fade-left">
                 <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6">arquitectura del
                     proceso</p>
                 <h2
@@ -394,8 +411,9 @@
     </section>
 
     <!-- Sub-bloque 2: La Intervención -->
-    <section class="relative py-40 bg-[#0F0F12]">
-        <div class="pl-[8%] pr-[8%] lg:pr-[35%]">
+    <section class="relative py-40 bg-[#0F0F12] overflow-hidden">
+        <div class="bg-watermark right-[-5%] bottom-[-5%] opacity-5 z-0">gpd.</div>
+        <div class="pl-[8%] pr-[8%] lg:pr-[35%] relative z-10">
             <div data-aos="fade">
                 <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6">el rol de la defensa
                 </p>
@@ -426,8 +444,9 @@
     <section class="relative py-40 overflow-hidden bg-fixed bg-cover bg-center"
         style="background-image: url('upscaled/fuero_penal.png');">
         <div class="absolute inset-0 bg-[#0F0F12]/[0.85]"></div>
-        <div class="relative z-10 pl-[8%] pr-[8%] lg:pl-[40%] lg:pr-[8%]">
-            <div data-aos="fade">
+        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-[8%] gap-16">
+            <!-- Left Side text & CTA -->
+            <div class="w-full lg:w-[50%]" data-aos="fade-right">
                 <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6">riesgo colateral</p>
                 <h2
                     class="font-serif-cormorant text-3xl md:text-4xl text-cold-white uppercase tracking-tighter mb-10 leading-tight">
@@ -449,12 +468,34 @@
                 </p>
                 <h4 class="font-serif-cormorant text-accent-burgundy text-lg uppercase tracking-widest mb-6">Garantías
                     Fundamentales:</h4>
-                <ul class="font-sans-inter text-sm text-text-metallic leading-loose space-y-4 list-none">
+                <ul class="font-sans-inter text-sm text-text-metallic leading-loose space-y-4 list-none mb-12">
                     <li class="pl-6 border-l border-border-bronze"><span class="text-cold-white font-bold">Derecho al
                             Silencio:</span> Herramienta estratégica, nunca indicio de culpa.</li>
                     <li class="pl-6 border-l border-border-bronze"><span class="text-cold-white font-bold">Presunción de
                             Inocencia:</span> Exigimos la prueba absoluta de cargo.</li>
                 </ul>
+
+                <a href="contacto.html" class="hero-cta font-sans-inter inline-block">INTERVENCIÓN INMEDIATA 24HS</a>
+            </div>
+
+            <!-- Right side multiple overlapping images -->
+            <div class="w-full lg:w-[45%] relative min-h-[500px]" data-aos="fade-left">
+                <!-- Image 1 -->
+                <img src="upscaled/imagen_2.jpg"
+                    class="absolute top-0 right-[5%] w-[65%] aspect-video object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale z-20 hover:grayscale-0 hover:z-30 transition-all duration-500"
+                    alt="Operativo Penal">
+                <!-- Image 2 -->
+                <img src="upscaled/imagen_3.jpeg"
+                    class="absolute bottom-10 left-[5%] w-[55%] aspect-square object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze grayscale opacity-80 z-10 hover:grayscale-0 hover:opacity-100 hover:z-30 transition-all duration-500"
+                    alt="Estrados">
+
+                <!-- Animated structural lines -->
+                <div
+                    class="absolute top-[30%] right-[60%] w-[40%] h-[1px] bg-border-bronze animate-draw-h z-30 opacity-70">
+                </div>
+                <div
+                    class="absolute top-[10%] right-[30%] w-[1px] h-[60%] bg-border-bronze animate-draw-v z-0 opacity-40">
+                </div>
             </div>
         </div>
     </section>
@@ -618,7 +659,7 @@
     <!-- Section: Contacto Home -->
     <section class="relative bg-deep-black min-h-[700px] flex items-center py-32">
         <!-- Parallax Map Background fading to right -->
-        <div class="absolute inset-y-0 left-0 w-full lg:w-[65%] z-50 pointer-events-auto" data-aos="fade">
+        <div class="absolute inset-y-0 left-0 w-full lg:w-[50vw] z-40 pointer-events-auto" data-aos="fade">
             <a href="contacto.html#mapa" class="block w-full h-full relative group overflow-hidden cursor-pointer">
                 <!-- Parallax Map Image -->
                 <img src="media/mapa_la_plata.jpg"

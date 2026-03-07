@@ -12,8 +12,12 @@ document.addEventListener('DOMContentLoaded', () => {
             delay: 4000,
             disableOnInteraction: false,
         },
-        allowTouchMove: false,
-        pointerEventsNone: true,
+        allowTouchMove: true,
+        pointerEventsNone: false,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
     });
 
     // 2. Partner Dossier: Static Grid (Swiper removed)
