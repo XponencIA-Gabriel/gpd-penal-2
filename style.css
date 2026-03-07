@@ -300,9 +300,22 @@ h6,
 }
 
 .animate-draw-v {
-    animation: drawLineVertical 1.5s cubic-bezier(0.8, 0, 0.2, 1) forwards;
+    animation: drawLineVertical 3s ease-out forwards;
 }
 
 .animate-draw-h {
-    animation: drawLineHorizontal 1.5s cubic-bezier(0.8, 0, 0.2, 1) forwards;
+    animation: drawLineHorizontal 3s ease-out forwards;
+}
+
+/* ── Typography Background Watermarks ────────────────── */
+.bg-watermark {
+    position: absolute;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25rem;
+    font-weight: 700;
+    line-height: 0.8;
+    color: #F2F2F2;
+    pointer-events: none;
+    user-select: none;
+    white-space: nowrap;
 }

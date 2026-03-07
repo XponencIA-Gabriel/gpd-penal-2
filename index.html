@@ -107,9 +107,6 @@
                         alt="Jurídico 4">
                 </div>
             </div>
-            <!-- Custom Swiper Navigation -->
-            <div class="swiper-button-next"></div>
-            <div class="swiper-button-prev"></div>
         </div>
 
         <!-- Hero Content -->
@@ -370,9 +367,12 @@
             <!-- Left Side: Overlapping Image Box -->
             <div class="w-full lg:w-[40%] relative" data-aos="fade-right">
                 <div class="relative aspect-[3/4] w-full max-w-sm mx-auto">
-                    <!-- Animated Golden Lines Behind -->
-                    <div class="absolute -left-6 top-10 w-[1px] bg-border-bronze animate-draw-v -z-10 h-[80%]"></div>
-                    <div class="absolute -bottom-6 left-10 h-[1px] bg-border-bronze animate-draw-h -z-10 w-[80%]"></div>
+                    <!-- Animated Golden Lines Inside/Around Image -->
+                    <div class="absolute left-4 top-4 w-[1px] bg-border-bronze animate-draw-v z-20 h-[50%] opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-4 right-4 h-[1px] bg-border-bronze animate-draw-h z-20 w-[50%] opacity-80">
+                    </div>
 
                     <img src="upscaled/justicia_la_plata.jpg"
                         class="w-full h-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-white/5 grayscale hover:grayscale-0 transition-all duration-700 relative z-10"
@@ -441,9 +441,7 @@
     </section>
 
     <!-- Sub-bloque 3: Las Consecuencias -->
-    <section class="relative py-40 overflow-hidden bg-fixed bg-cover bg-center"
-        style="background-image: url('upscaled/fuero_penal.png');">
-        <div class="absolute inset-0 bg-[#0F0F12]/[0.85]"></div>
+    <section class="relative py-40 bg-[#0F0F12]">
         <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-[8%] gap-16">
             <!-- Left Side text & CTA -->
             <div class="w-full lg:w-[50%]" data-aos="fade-right">
@@ -478,23 +476,23 @@
                 <a href="contacto.html" class="hero-cta font-sans-inter inline-block">INTERVENCIÓN INMEDIATA 24HS</a>
             </div>
 
-            <!-- Right side multiple overlapping images -->
+            <!-- Right side overlapping images (Static B&W Back, Color Front) -->
             <div class="w-full lg:w-[45%] relative min-h-[500px]" data-aos="fade-left">
-                <!-- Image 1 -->
-                <img src="upscaled/imagen_2.jpg"
-                    class="absolute top-0 right-[5%] w-[65%] aspect-video object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale z-20 hover:grayscale-0 hover:z-30 transition-all duration-500"
-                    alt="Operativo Penal">
-                <!-- Image 2 -->
-                <img src="upscaled/imagen_3.jpeg"
-                    class="absolute bottom-10 left-[5%] w-[55%] aspect-square object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze grayscale opacity-80 z-10 hover:grayscale-0 hover:opacity-100 hover:z-30 transition-all duration-500"
-                    alt="Estrados">
+                <!-- Image Back (B&W) -->
+                <img src="upscaled/fuero_penal_la_plata.webp"
+                    class="absolute top-0 right-[5%] w-[65%] aspect-video object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale z-10"
+                    alt="Fuero Penal La Plata">
+                <!-- Image Front (Color) -->
+                <img src="upscaled/fuero_penal.png"
+                    class="absolute bottom-10 left-[5%] w-[55%] aspect-square object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze z-20"
+                    alt="Estrategia Penal">
 
-                <!-- Animated structural lines -->
+                <!-- Animated structural lines (Contained within right element borders) -->
                 <div
-                    class="absolute top-[30%] right-[60%] w-[40%] h-[1px] bg-border-bronze animate-draw-h z-30 opacity-70">
+                    class="absolute top-[20%] right-[75%] w-[20%] h-[1px] bg-border-bronze animate-draw-h z-30 opacity-70">
                 </div>
                 <div
-                    class="absolute top-[10%] right-[30%] w-[1px] h-[60%] bg-border-bronze animate-draw-v z-0 opacity-40">
+                    class="absolute top-[-5%] right-[10%] w-[1px] h-[30%] bg-border-bronze animate-draw-v z-0 opacity-40">
                 </div>
             </div>
         </div>
@@ -509,150 +507,113 @@
             </h2>
         </div>
 
-        <div class="relative flex overflow-hidden group">
+        <div class="relative group max-w-[1400px] mx-auto px-4">
+            <!-- Left Fade -->
             <div
                 class="absolute left-0 top-0 bottom-0 w-16 md:w-48 bg-gradient-to-r from-anthracite to-transparent z-10 pointer-events-none">
             </div>
+            <!-- Right Fade -->
             <div
                 class="absolute right-0 top-0 bottom-0 w-16 md:w-48 bg-gradient-to-l from-anthracite to-transparent z-10 pointer-events-none">
             </div>
 
-            <div class="flex flex-nowrap animate-marquee group-hover:[animation-play-state:paused] w-max">
-                <div class="flex gap-8 px-4 w-max">
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Cuando la
-                            situación parecía irreversible, la intervención de la firma garantizó el mejor resultado
-                            posible. La precisión técnica es absoluta."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Empresario del Sector Privado</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Defensa Penal Económica</p>
+            <div class="swiper testimoniosSwiper">
+                <div class="swiper-wrapper py-4">
+                    <!-- Testimonio 1 -->
+                    <div class="swiper-slide !w-[350px] md:!w-[450px]">
+                        <div
+                            class="bg-deep-black border border-white/5 p-10 h-full flex flex-col justify-between group/card hover:border-border-bronze/50 transition-colors duration-500">
+                            <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Cuando la
+                                situación parecía irreversible, la intervención de la firma garantizó el mejor resultado
+                                posible. La precisión técnica es absoluta."</p>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <p
+                                    class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
+                                    Empresario del Sector Privado</p>
+                                <p
+                                    class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
+                                    Defensa Penal Económica</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"El nivel de
-                            dedicación a mi causa fue excepcional. No somos un número más, sino un caso analizado hasta
-                            el último detalle procesal."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Funcionario Público</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Causa Compleja Federal</p>
+                    <!-- Testimonio 2 -->
+                    <div class="swiper-slide !w-[350px] md:!w-[450px]">
+                        <div
+                            class="bg-deep-black border border-white/5 p-10 h-full flex flex-col justify-between group/card hover:border-border-bronze/50 transition-colors duration-500">
+                            <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"El nivel
+                                de dedicación a mi causa fue excepcional. No somos un número más, sino un caso analizado
+                                hasta el último detalle procesal."</p>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <p
+                                    class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
+                                    Funcionario Público</p>
+                                <p
+                                    class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
+                                    Causa Compleja Federal</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Su
-                            experiencia previa liderando juicios orales se hace evidente desde la primera consulta.
-                            Saben exactamente cómo piensa el juez."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Profesional Independiente</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Absolución en Juicio Oral</p>
+                    <!-- Testimonio 3 -->
+                    <div class="swiper-slide !w-[350px] md:!w-[450px]">
+                        <div
+                            class="bg-deep-black border border-white/5 p-10 h-full flex flex-col justify-between group/card hover:border-border-bronze/50 transition-colors duration-500">
+                            <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Su
+                                experiencia previa liderando juicios orales se hace evidente desde la primera consulta.
+                                Saben exactamente cómo piensa el juez."</p>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <p
+                                    class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
+                                    Profesional Independiente</p>
+                                <p
+                                    class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
+                                    Absolución en Juicio Oral</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Lograron
-                            desarticular una acusación ilegítima en tiempo récord. Su servicio de guardia penal de
-                            urgencia hizo toda la diferencia."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Directivo Corporativo</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Excarcelación Urgente</p>
+                    <!-- Testimonio 4 -->
+                    <div class="swiper-slide !w-[350px] md:!w-[450px]">
+                        <div
+                            class="bg-deep-black border border-white/5 p-10 h-full flex flex-col justify-between group/card hover:border-border-bronze/50 transition-colors duration-500">
+                            <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Lograron
+                                desarticular una acusación ilegítima en tiempo récord. Su servicio de guardia penal de
+                                urgencia hizo toda la diferencia."</p>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <p
+                                    class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
+                                    Directivo Corporativo</p>
+                                <p
+                                    class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
+                                    Excarcelación Urgente</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Me brindaron
-                            tranquilidad en el peor momento de mi vida. Actuaron con total confidencialidad, discreción
-                            y eficacia técnica impecable."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Cliente Particular</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Casación Penal</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Set 2 (Duplicado exacto) -->
-                <div class="flex gap-8 px-4 w-max">
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Cuando la
-                            situación parecía irreversible, la intervención de la firma garantizó el mejor resultado
-                            posible. La precisión técnica es absoluta."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Empresario del Sector Privado</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Defensa Penal Económica</p>
-                        </div>
-                    </div>
-
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"El nivel de
-                            dedicación a mi causa fue excepcional. No somos un número más, sino un caso analizado hasta
-                            el último detalle procesal."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Funcionario Público</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Causa Compleja Federal</p>
-                        </div>
-                    </div>
-
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Su
-                            experiencia previa liderando juicios orales se hace evidente desde la primera consulta.
-                            Saben exactamente cómo piensa el juez."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Profesional Independiente</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Absolución en Juicio Oral</p>
-                        </div>
-                    </div>
-
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Lograron
-                            desarticular una acusación ilegítima en tiempo récord. Su servicio de guardia penal de
-                            urgencia hizo toda la diferencia."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Directivo Corporativo</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Excarcelación Urgente</p>
-                        </div>
-                    </div>
-
-                    <div
-                        class="w-[350px] md:w-[450px] bg-deep-black border border-white/5 p-10 flex flex-col justify-between shrink-0 whitespace-normal group/card hover:border-border-bronze/50 transition-colors duration-500">
-                        <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Me brindaron
-                            tranquilidad en el peor momento de mi vida. Actuaron con total confidencialidad, discreción
-                            y eficacia técnica impecable."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <p class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
-                                Cliente Particular</p>
-                            <p class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
-                                Casación Penal</p>
+                    <!-- Testimonio 5 -->
+                    <div class="swiper-slide !w-[350px] md:!w-[450px]">
+                        <div
+                            class="bg-deep-black border border-white/5 p-10 h-full flex flex-col justify-between group/card hover:border-border-bronze/50 transition-colors duration-500">
+                            <p class="font-serif-cormorant text-2xl text-cold-white mb-8 italic leading-snug">"Me
+                                brindaron tranquilidad en el peor momento de mi vida. Actuaron con total
+                                confidencialidad, discreción y eficacia técnica impecable."</p>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <p
+                                    class="font-sans-inter text-border-bronze text-sm font-bold uppercase tracking-widest">
+                                    Cliente Particular</p>
+                                <p
+                                    class="font-sans-inter text-text-metallic text-[10px] tracking-widest uppercase mt-2">
+                                    Casación Penal</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Swiper Navigation -->
+            <div class="swiper-button-next !right-[-20px] md:!right-[20px] scale-[0.8] md:scale-100"></div>
+            <div class="swiper-button-prev !left-[-20px] md:!left-[20px] scale-[0.8] md:scale-100"></div>
         </div>
     </section>
 

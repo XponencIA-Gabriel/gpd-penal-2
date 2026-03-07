@@ -12,8 +12,19 @@ document.addEventListener('DOMContentLoaded', () => {
             delay: 4000,
             disableOnInteraction: false,
         },
-        allowTouchMove: true,
-        pointerEventsNone: false,
+        allowTouchMove: false,
+        pointerEventsNone: true,
+    });
+
+    // 2. Testimonios Swiper
+    const testimoniosSwiper = new Swiper('.testimoniosSwiper', {
+        slidesPerView: 'auto',
+        spaceBetween: 32,
+        loop: true,
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
         navigation: {
             nextEl: '.swiper-button-next',
             prevEl: '.swiper-button-prev',
