@@ -718,20 +718,24 @@
                 <a href="contacto.html" class="hero-cta font-sans-inter inline-block">INTERVENCIÓN INMEDIATA 24HS</a>
             </div>
 
-            <!-- Right side overlapping images (Static B&W Back, Color Front) -->
-            <div class="w-full lg:w-[45%] relative min-h-[500px]" data-aos="fade">
-                <!-- Image Back (B&W) -->
-                <img src="upscaled/fuero_penal_la_plata.webp"
-                    class="absolute top-[-5%] right-0 w-[95%] aspect-video object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale z-10"
-                    alt="Fuero Penal La Plata">
-                <!-- Image Front (Color that must be grayscale and larger now) -->
-                <img src="upscaled/fuero_penal.png"
-                    class="absolute bottom-[-10%] left-[-5%] w-[80%] aspect-square object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze z-20 grayscale"
-                    alt="Estrategia Penal">
+            <!-- Right side separated images (Vertical Stack) -->
+            <div class="w-full lg:w-[45%] flex flex-col gap-12" data-aos="fade">
+                <!-- Image 1 (B&W) -->
+                <div class="relative">
+                    <img src="upscaled/fuero_penal_la_plata.webp"
+                        class="w-full aspect-video object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale"
+                        alt="Fuero Penal La Plata">
+                    <!-- Animated structural vertical line -->
+                    <div
+                        class="absolute top-[-20px] right-[10%] w-[1px] h-[40px] bg-border-bronze animate-draw-v opacity-40">
+                    </div>
+                </div>
 
-                <!-- Animated structural vertical line (Contained within right element borders) -->
-                <div
-                    class="absolute top-[-5%] right-[10%] w-[1px] h-[30%] bg-border-bronze animate-draw-v z-0 opacity-40">
+                <!-- Image 2 (Grayscale Strategia) -->
+                <div class="relative pl-12">
+                    <img src="upscaled/fuero_penal.png"
+                        class="w-full aspect-square object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze grayscale"
+                        alt="Estrategia Penal">
                 </div>
             </div>
         </div>
