@@ -33,6 +33,18 @@
                         'sans-inter': ['Inter', 'sans-serif'],
                         'mono-roboto': ['Roboto Mono', 'monospace'],
                     },
+                    spacing: {
+                        'xs': 'var(--space-xs)',
+                        'sm': 'var(--space-sm)',
+                        'md': 'var(--space-md)',
+                        'lg': 'var(--space-lg)',
+                        'xl': 'var(--space-xl)',
+                        '2xl': 'var(--space-2xl)',
+                        '3xl': 'var(--space-3xl)',
+                        'section': 'var(--space-section)',
+                        'hero': 'var(--space-hero)',
+                        'gutter': '8%',
+                    },
                 }
             }
         }
@@ -44,7 +56,7 @@
     <!-- Header -->
     <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
         <div class="flex justify-between items-center h-24">
-            <div class="pl-[8%] flex items-center">
+            <div class="pl-gutter flex items-center">
                 <a href="index.html" class="font-serif-cormorant text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
             </div>
             <nav
@@ -70,19 +82,18 @@
     </header>
 
     <!-- Unified Hero / Manifiesto Section -->
-    <section class="relative pt-64 pb-32 overflow-hidden bg-fixed bg-cover bg-center"
+    <section class="relative pt-64 pb-section overflow-hidden bg-fixed bg-cover bg-center"
         style="background-image: url('upscaled/justicia_irurtia.jpg');">
         <div class="absolute inset-0 bg-gradient-to-b from-deep-black/70 via-deep-black/95 to-deep-black"></div>
         <div class="bg-watermark right-[-5%] top-1/2 -translate-y-1/2 opacity-[0.03] z-0 pointer-events-none absolute">
             gpd.</div>
 
-        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-[8%] gap-16">
+        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-gutter gap-16">
             <!-- Left Side text -->
             <div class="w-full lg:w-[50%]" data-aos="fade">
                 <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">trayectoria ex
                     magistratura.</p>
-                <h1
-                    class="font-serif-cormorant text-5xl md:text-7xl font-bold uppercase tracking-tighter text-cold-white mb-6 leading-tight">
+                <h1 class="hero-title mb-6">
                     Nuestra Identidad.
                 </h1>
 
@@ -110,27 +121,28 @@
                     <div class="absolute left-4 top-4 w-[1px] bg-border-bronze animate-draw-v z-20 h-[50%] opacity-80">
                     </div>
                     <img src="upscaled/justicia_estatuilla.jpg"
-                        class="w-full h-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-white/5 grayscale relative z-10 hover:-translate-y-2 hover:scale-[1.02] transition-transform duration-700"
+                        class="w-full h-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-white/5 grayscale relative z-10"
                         alt="Justicia - Rogelio Yrurtia">
                 </div>
             </div>
         </div>
     </section>
 
-    <main class="py-16">
+    <main class="py-xl">
 
         <!-- Dynamic Partners (Reusing from index but expanded) -->
         <section id="socios"
-            class="bg-anthracite py-32 px-[8%] border-y border-white border-opacity-5 relative overflow-hidden">
+            class="bg-anthracite py-section px-gutter border-y border-white border-opacity-5 relative overflow-hidden">
             <div class="bg-watermark right-[-5%] bottom-[10%] opacity-5">gpd.</div>
             <h2 class="font-serif-cormorant text-5xl mb-24 uppercase font-bold tracking-widest relative z-10">El Alto
                 Mando</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative z-10">
                 <!-- Socio 1 -->
                 <div class="group">
-                    <div class="h-[450px] mb-8 overflow-hidden border border-border-bronze border-opacity-30 relative">
+                    <div
+                        class="h-[450px] mb-8 overflow-hidden border border-border-bronze border-opacity-30 relative flex items-center justify-center bg-anthracite">
                         <img src="media/portrait_placeholder.jpg"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 portrait-thumbnail img-partner-1"
                             alt="Dr. Goncebat">
                         <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                     </div>
@@ -144,7 +156,7 @@
                 <div class="group">
                     <div class="h-[450px] mb-8 overflow-hidden border border-border-bronze border-opacity-30 relative">
                         <img src="media/portrait_placeholder.jpg"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 portrait-thumbnail img-partner-2"
                             alt="Dr. Palomino">
                         <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                     </div>
@@ -158,7 +170,7 @@
                 <div class="group">
                     <div class="h-[450px] mb-8 overflow-hidden border border-border-bronze border-opacity-30 relative">
                         <img src="media/portrait_placeholder.jpg"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 portrait-thumbnail img-partner-3"
                             alt="Dr. Drocchi">
                         <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                     </div>

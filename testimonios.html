@@ -30,6 +30,18 @@
                         'sans-inter': ['Inter', 'sans-serif'],
                         'mono-roboto': ['Roboto Mono', 'monospace'],
                     },
+                    spacing: {
+                        'xs': 'var(--space-xs)',
+                        'sm': 'var(--space-sm)',
+                        'md': 'var(--space-md)',
+                        'lg': 'var(--space-lg)',
+                        'xl': 'var(--space-xl)',
+                        '2xl': 'var(--space-2xl)',
+                        '3xl': 'var(--space-3xl)',
+                        'section': 'var(--space-section)',
+                        'hero': 'var(--space-hero)',
+                        'gutter': '8%',
+                    },
                 }
             }
         }
@@ -41,7 +53,7 @@
     <!-- Header -->
     <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
         <div class="flex justify-between items-center h-24">
-            <div class="pl-[8%] flex items-center">
+            <div class="pl-gutter flex items-center">
                 <a href="index.html" class="font-serif-cormorant text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
             </div>
             <nav
@@ -65,11 +77,11 @@
         </div>
     </header>
 
-    <main class="px-[8%] py-32">
-        <header class="mb-32 text-center" data-aos="fade">
+    <main class="px-gutter py-section">
+        <header class="mb-section text-center" data-aos="fade">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">referencias
                 institucionales.</p>
-            <h1 class="font-serif-cormorant text-6xl md:text-8xl font-bold uppercase tracking-tighter">EL VALOR DE LA
+            <h1 class="hero-title">EL VALOR DE LA
                 CONFIANZA.</h1>
         </header>
 

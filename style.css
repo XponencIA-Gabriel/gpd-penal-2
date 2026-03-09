@@ -9,6 +9,19 @@
      Text Metallic: #A6ABB6
    ===================================================== */
 
+:root {
+    /* Spacing System (8px Grid Based) */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+    --space-section: 160px;
+    --space-hero: 240px;
+}
+
 /* ── Typography ─────────────────────────────────────── */
 /* Only use Cormorant Garamond (headings) and Inter (body). Never Arial, serif, or Cinzel. */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;700&display=swap');
@@ -52,9 +65,41 @@ h6,
             rgba(15, 15, 18, 0.92) 100%);
 }
 
-/* ── Hero Title: Plain White Cold (No animation on title) ── */
+/* ── Hero Title: Unified Typography Tokens ────────── */
+:root {
+    --hero-title-size: 5rem;
+    /* Default for desktop */
+    --hero-title-size-mobile: 3.5rem;
+}
+
+@media (min-width: 768px) {
+    :root {
+        --hero-title-size: 6rem;
+        /* High-end editorial size */
+    }
+}
+
+@media (min-width: 1280px) {
+    :root {
+        --hero-title-size: 7.5rem;
+        /* Premium large screen size */
+    }
+}
+
 .hero-title {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: var(--hero-title-size-mobile) !important;
     color: #F2F2F2;
+    text-transform: uppercase;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: var(--hero-title-size) !important;
+    }
 }
 
 /* ── CTA Button: Metallic Shimmer ───────────────────── */
@@ -74,13 +119,13 @@ h6,
     align-items: center;
     justify-content: center;
     text-align: center;
-    transition: background 0.4s ease, transform 0.3s ease;
+    transition: background 0.36s ease-in-out, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     border: 1px solid rgba(166, 137, 66, 0.3);
 }
 
 .hero-cta:hover {
     background: #6e1020;
-    transform: translateY(-2px);
+    transform: translateY(-1px);
 }
 
 /* The metallic golden shimmer streak */
@@ -120,7 +165,7 @@ h6,
     background-color: var(--color-deep-black);
     /* Fallback */
     overflow: hidden;
-    border-top: 5px solid var(--color-accent-burgundy);
+    border-top: 1px solid #8C182A;
 }
 
 .footer-bg-img {
@@ -160,7 +205,7 @@ h6,
     text-transform: uppercase;
     letter-spacing: 0.1em;
     z-index: 10;
-    transition: background 0.3s ease;
+    transition: background 0.24s ease-in-out;
 }
 
 .btn-top:hover {
@@ -177,7 +222,7 @@ h6,
     border: 1px solid rgba(166, 137, 66, 0.4);
     pointer-events: none;
     z-index: 5;
-    transition: transform 0.5s ease;
+    transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .overlap-line-tl {
@@ -189,21 +234,21 @@ h6,
 }
 
 .plaque-container:hover .overlap-line-tl {
-    transform: translate(-15px, -15px);
+    transform: translate(-11px, -11px);
 }
 
 .plaque-container:hover .overlap-line-br {
-    transform: translate(15px, 15px);
+    transform: translate(11px, 11px);
 }
 
 /* ── Partners: Hover Glow ─────────────────────────── */
 .partner-name {
-    transition: text-shadow 0.4s ease, color 0.4s ease;
+    transition: text-shadow 0.36s ease-in-out, color 0.24s ease-in-out;
 }
 
 .partner-card:hover .partner-name {
     color: #FFFFFF;
-    text-shadow: 0 0 10px rgba(242, 242, 242, 0.4), 0 0 20px rgba(140, 24, 42, 0.2);
+    text-shadow: 0 0 8px rgba(242, 242, 242, 0.18), 0 0 16px rgba(140, 24, 42, 0.12);
 }
 
 
@@ -212,26 +257,25 @@ h6,
     /* Increased spacing for better "air" */
 }
 
-/* ── WhatsApp Pulse Animation ──────────────────────── */
+/* ── WhatsApp Pulse Animation — 3 pulses, then rests ── */
 @keyframes wa-pulse {
-    0% {
+
+    0%,
+    100% {
         transform: scale(1);
-        box-shadow: 0 4px 20px rgba(166, 137, 66, 0.3);
+        box-shadow: 0 4px 20px rgba(166, 137, 66, 0.25);
     }
 
     50% {
-        transform: scale(1.08);
-        box-shadow: 0 4px 35px rgba(166, 137, 66, 0.5);
-    }
-
-    100% {
-        transform: scale(1);
-        box-shadow: 0 4px 20px rgba(166, 137, 66, 0.3);
+        transform: scale(1.05);
+        box-shadow: 0 4px 28px rgba(166, 137, 66, 0.4);
     }
 }
 
 .wa-pulse {
-    animation: wa-pulse 3s infinite ease-in-out;
+    /* 3 pulses × 1.6s each = 4.8s active, then 8s pause via delay trick */
+    animation: wa-pulse 1.6s ease-in-out 3;
+    animation-delay: 1s;
 }
 
 /* ── Infinite Marquee Testimonials ────────────────────── */
@@ -259,7 +303,7 @@ h6,
     width: 60px !important;
     height: 60px !important;
     border-radius: 50%;
-    transition: all 0.3s ease;
+    transition: background 0.24s ease-in-out, border-color 0.24s ease-in-out, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .swiper-button-next:after,
@@ -271,7 +315,100 @@ h6,
 .swiper-button-prev:hover {
     background: rgba(140, 24, 42, 0.8);
     border-color: #8C182A;
-    transform: scale(1.05);
+    transform: scale(1.03);
+}
+
+/* ── Swiper Cinematic Framing — 8px Grid Compatible ── */
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    /* Centrado horizontal */
+    align-items: center;
+    /* Centrado vertical */
+    overflow: hidden;
+    width: 100%;
+}
+
+.swiper-slide img {
+    max-width: 100%;
+    max-height: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Mantenemos cover para estética editorial, pero centrado por flex */
+    object-position: center;
+    transition: transform 0.64s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Para imágenes con tamaño irregular (Método 2 sugerido) */
+.img-contain {
+    object-fit: contain !important;
+}
+
+/* Specific framing for press thumbnails if needed */
+.press-thumbnail {
+    object-position: center 40%;
+}
+
+.medios-slide {
+    padding: 24px;
+    /* Gallery "framed" feel */
+}
+
+.portrait-thumbnail {
+    object-position: center 30%;
+    /* Focus on the upper third (faces) */
+}
+
+/* ── Individual Asset Framing (Manual Control) ────── */
+/* Use these classes to fine-tune each image independently */
+
+.img-partner-1 {
+    object-position: center 25%;
+}
+
+.img-partner-2 {
+    object-position: center 30%;
+}
+
+.img-partner-3 {
+    object-position: center 20%;
+}
+
+.img-press-1 {
+    object-position: center 40%;
+}
+
+.img-press-2 {
+    object-position: center 40%;
+}
+
+.img-press-3 {
+    object-position: center 40%;
+}
+
+.img-press-4 {
+    object-position: center 40%;
+}
+
+.img-press-5 {
+    object-position: center 40%;
+}
+
+.img-hero-1 {
+    object-position: center 50%;
+}
+
+.img-hero-2 {
+    object-position: center 50%;
+}
+
+.img-hero-3 {
+    object-position: center 50%;
+}
+
+.img-hero-4 {
+    object-position: center 50%;
 }
 
 /* ── Animated Draw Lines ──────────────────────────── */
@@ -300,11 +437,11 @@ h6,
 }
 
 .animate-draw-v {
-    animation: drawLineVertical 3s ease-out forwards;
+    animation: drawLineVertical 1.8s ease-in-out forwards;
 }
 
 .animate-draw-h {
-    animation: drawLineHorizontal 3s ease-out forwards;
+    animation: drawLineHorizontal 1.8s ease-in-out forwards;
 }
 
 /* ── Typography Background Watermarks ────────────────── */

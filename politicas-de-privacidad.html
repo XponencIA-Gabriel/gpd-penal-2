@@ -28,8 +28,19 @@
                         'text-metallic': '#A6ABB6',
                     },
                     fontFamily: {
-                        'serif-cormorant': ['Cormorant Garamond', 'serif'],
-                        'sans-inter': ['Inter', 'sans-serif'],
+                        'mono-roboto': ['Roboto Mono', 'monospace'],
+                    },
+                    spacing: {
+                        'xs': 'var(--space-xs)',
+                        'sm': 'var(--space-sm)',
+                        'md': 'var(--space-md)',
+                        'lg': 'var(--space-lg)',
+                        'xl': 'var(--space-xl)',
+                        '2xl': 'var(--space-2xl)',
+                        '3xl': 'var(--space-3xl)',
+                        'section': 'var(--space-section)',
+                        'hero': 'var(--space-hero)',
+                        'gutter': '8%',
                     },
                 }
             }
@@ -42,7 +53,7 @@
     <!-- Header -->
     <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
         <div class="flex justify-between items-center h-24">
-            <div class="pl-[8%] flex items-center">
+            <div class="pl-gutter flex items-center">
                 <a href="index.html" class="font-serif-cormorant text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
             </div>
             <nav
@@ -65,8 +76,8 @@
         </div>
     </header>
 
-    <main class="px-[8%] py-32 max-w-5xl mx-auto">
-        <header class="mb-32" data-aos="fade">
+    <main class="px-gutter py-section max-w-5xl mx-auto">
+        <header class="mb-section" data-aos="fade">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">CONFIDENCIALIDAD
                 ABSOLUTA.</p>
             <h1
@@ -136,7 +147,7 @@
         <div class="footer-overlay-gradient absolute inset-0 bg-gradient-to-t from-[#deep-black] to-transparent"></div>
         <a href="#" class="btn-top">Ir arriba</a>
 
-        <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-12 items-start py-10 px-[8%]">
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-12 items-start py-10 px-gutter">
             <div class="md:col-span-4">
                 <h2 class="font-serif-cormorant text-4xl text-white font-bold tracking-tighter mb-10 leading-none">
                     <span class="text-[10px] block font-sans-inter tracking-[0.4em] text-border-bronze mb-2">UNIDAD DE
@@ -176,7 +187,7 @@
         </div>
 
         <div
-            class="relative z-10 mx-[8%] mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase pb-10">
+            class="relative z-10 mx-gutter mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase pb-10">
             <p>&copy; 2026 GPD. TODOS LOS DERECHOS RESERVADOS.</p>
             <div class="flex items-center space-x-4 text-[10px] tracking-widest uppercase mb-4 md:mb-0">
                 <a href="politicas-de-privacidad.html" class="text-border-bronze">Políticas de Privacidad</a>

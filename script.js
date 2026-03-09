@@ -31,7 +31,30 @@ document.addEventListener('DOMContentLoaded', () => {
         },
     });
 
-    // 2. Partner Dossier: Static Grid (Swiper removed)
+    // 3. Medios Swiper – Carrusel horizontal de videos de prensa
+    const mediosSwiper = new Swiper('.mediosSwiper', {
+        slidesPerView: 1.2,
+        spaceBetween: 16,
+        centeredSlides: false,
+        loop: false,
+        navigation: {
+            nextEl: '.medios-next',
+            prevEl: '.medios-prev',
+        },
+        breakpoints: {
+            640: {
+                slidesPerView: 2,
+                spaceBetween: 20,
+            },
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 24,
+            },
+        },
+    });
+
+    // Partner Dossier: Static Grid (Swiper removed)
+
 
     // 3. AOS: Scroll animations (Fade only as per request)
     AOS.init({
