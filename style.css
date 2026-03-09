@@ -456,3 +456,35 @@ h6,
     user-select: none;
     white-space: nowrap;
 }
+
+@media (max-width: 767px) {
+    :root {
+        --space-section: 80px;
+        --space-hero: 120px;
+    }
+
+    /* Centered titles on mobile */
+    h2,
+    h3,
+    h4,
+    h5,
+    .font-serif-cormorant {
+        text-align: center !important;
+    }
+
+    /* Smaller margins for sections (Vertical ONLY) */
+    .py-section {
+        padding-top: var(--space-section) !important;
+        padding-bottom: var(--space-section) !important;
+    }
+
+    .py-hero {
+        padding-top: var(--space-hero) !important;
+        padding-bottom: var(--space-hero) !important;
+    }
+
+    /* Video Section larger view */
+    .medios-slide {
+        padding: 12px 0;
+    }
+}

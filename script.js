@@ -33,9 +33,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. Medios Swiper – Carrusel horizontal de videos de prensa
     const mediosSwiper = new Swiper('.mediosSwiper', {
-        slidesPerView: 1.2,
+        slidesPerView: 1,
         spaceBetween: 16,
-        centeredSlides: false,
+        centeredSlides: true,
         loop: false,
         navigation: {
             nextEl: '.medios-next',
