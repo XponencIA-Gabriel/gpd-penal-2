@@ -520,3 +520,35 @@ h6,
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 }
+
+/* Image Offset Block Utility */
+.img-offset-block {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.img-offset-block::after {
+    content: "";
+    position: absolute;
+    top: 25px;
+    right: -25px;
+    width: 100%;
+    height: 100%;
+    background-color: #A68942;
+    opacity: 0.25;
+    z-index: 0;
+    pointer-events: none;
+    transition: all 0.5s ease;
+}
+
+.img-offset-block:hover::after {
+    top: 15px;
+    right: -15px;
+    opacity: 0.4;
+}
+
+.img-offset-block .relative.z-10 {
+    position: relative;
+    z-index: 10;
+}
