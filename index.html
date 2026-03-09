@@ -82,7 +82,7 @@
             <!-- Left: Logo -->
             <div class="pl-gutter flex items-center">
                 <a href="#"
-                    class="font-serif-cormorant text-2xl md:text-4xl font-bold tracking-tighter logo-gpd">GPD.</a>
+                    class="font-serif-cormorant text-2xl md:text-4xl font-bold tracking-tighter logo-gpd">gpd.</a>
             </div>
 
             <!-- Center: Nav -->
@@ -443,7 +443,8 @@
     <section class="bg-anthracite py-hero overflow-hidden border-y border-white border-opacity-5">
         <div class="px-gutter mb-20 md:text-center">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">el alto mando.</p>
-            <h2 class="font-serif-cormorant text-6xl font-bold tracking-tighter">DOSSIER SOCIADOS.</h2>
+            <h2 class="font-serif-cormorant text-6xl font-bold tracking-tighter section-title-mobile">DOSSIER SOCIADOS.
+            </h2>
         </div>
 
         <div class="px-gutter grid grid-cols-1 md:grid-cols-3 gap-12">
@@ -505,7 +506,8 @@
         <div class="md:text-center mb-16">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respaldo institucional
             </p>
-            <h2 class="font-serif-cormorant text-5xl font-bold tracking-tighter text-cold-white uppercase">
+            <h2
+                class="font-serif-cormorant text-5xl font-bold tracking-tighter text-cold-white uppercase section-title-mobile">
                 Instituciones.</h2>
         </div>
         <div class="flex flex-wrap justify-center items-center gap-16 md:gap-24">
@@ -541,7 +543,7 @@
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 md:text-center"
                 data-aos="fade">áreas
                 de intervención.</p>
-            <h2 class="font-serif-cormorant text-5xl md:text-7xl mb-20 uppercase tracking-tighter leading-tight"
+            <h2 class="font-serif-cormorant text-5xl md:text-7xl mb-20 uppercase tracking-tighter leading-tight section-title-mobile"
                 data-aos="fade">jurisprudencia<br>técnica especializada.</h2>
 
             <div
@@ -780,7 +782,7 @@
                     <div
                         class="absolute top-[-30px] right-[10%] w-[1px] h-[80px] bg-border-bronze animate-draw-v opacity-60 z-20">
                     </div>
-                    <img src="upscaled/fuero_penal_la_plata.webp"
+                    <img src="upscaled/fuero_penal_la_plata.jpg"
                         class="w-full aspect-[4/5] object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale relative z-10"
                         alt="Fuero Penal La Plata">
                 </div>
@@ -923,9 +925,11 @@
     </section>
 
     <!-- Section: Contacto Home -->
-    <section class="relative bg-deep-black min-h-[700px] flex items-center py-section">
-        <!-- Parallax Map Background fading to right -->
-        <div class="absolute inset-y-0 left-0 w-full lg:w-[50vw] z-40 pointer-events-auto" data-aos="fade">
+    <section
+        class="relative bg-deep-black contact-section-mobile flex flex-col lg:flex-row lg:items-center lg:min-h-[700px] lg:py-section">
+        <!-- Parallax Map Background (Top on mobile, Left on desktop) -->
+        <div class="contact-map-wrapper w-full h-[280px] lg:absolute lg:inset-y-0 lg:left-0 lg:w-[50vw] lg:h-full z-10 pointer-events-auto"
+            data-aos="fade">
             <a href="contacto.html#mapa" class="block w-full h-full relative group overflow-hidden cursor-pointer">
                 <!-- Parallax Map Image -->
                 <img src="media/mapa_la_plata.jpg"
@@ -958,9 +962,10 @@
             </a>
         </div>
 
-        <div class="relative z-10 container mx-auto px-[8%] flex justify-end">
+        <div
+            class="relative z-20 w-full lg:container lg:mx-auto px-[5%] lg:px-[8%] flex lg:justify-end py-section lg:py-0">
             <!-- Right Side: Conversion Form (Dark Premium) -->
-            <div class="w-full lg:w-[45%] bg-anthracite/95 backdrop-blur-xl p-10 lg:p-12 shadow-2xl border-l-4 border-accent-burgundy"
+            <div class="w-full lg:w-[45%] bg-anthracite/95 backdrop-blur-xl p-8 lg:p-12 shadow-2xl border-l-4 border-accent-burgundy contact-form-wrapper"
                 data-aos="fade">
                 <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respuesta
                     inmediata.</p>

@@ -486,7 +486,6 @@ h6,
         --space-hero: 120px;
     }
 
-
     /* Smaller margins for sections (Vertical ONLY) */
     .py-section {
         padding-top: var(--space-section) !important;
@@ -518,6 +517,68 @@ h6,
         display: flex !important;
         background-color: #1C1F26;
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    /* ── Mobile: Section Title Standardization ───────── */
+    /* Clamp all large headings that may overflow narrow screens */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        max-width: 100%;
+        word-break: break-word;
+    }
+
+    /* Unified section title treatment on mobile */
+    .section-title-mobile {
+        font-size: 2.5rem !important;
+        line-height: 1 !important;
+        letter-spacing: -0.04em !important;
+        max-width: 100% !important;
+        overflow-wrap: break-word !important;
+    }
+
+    /* Cormorant titles that overflow (e.g. hero-title) */
+    .hero-title {
+        font-size: 2.8rem !important;
+        max-width: 100% !important;
+        word-break: break-word !important;
+    }
+
+    /* ── Mobile: Footer smaller padding ─────────────── */
+    .footer-spacious {
+        padding: 60px 5% 40px 5% !important;
+    }
+
+    /* ── Mobile: Nav Logo slightly larger ───────────── */
+    .logo-gpd {
+        font-size: 1.75rem !important;
+    }
+
+    /* ── Mobile: Hamburger menu font smaller ─────────── */
+    #mobile-menu a {
+        font-size: 1.5rem !important;
+    }
+
+    /* ── Mobile: Contact section stacked layout ──────── */
+    .contact-map-wrapper {
+        position: relative !important;
+        width: 100% !important;
+        height: 260px !important;
+        inset: unset !important;
+    }
+
+    .contact-section-mobile {
+        flex-direction: column !important;
+        min-height: auto !important;
+    }
+
+    .contact-form-wrapper {
+        width: 100% !important;
+        z-index: 10 !important;
+        position: relative !important;
     }
 }
 
