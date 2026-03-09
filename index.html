@@ -59,6 +59,23 @@
 
 <body class="bg-deep-black text-cold-white font-sans-inter overflow-x-hidden">
 
+    <!-- Mobile Phone Bar (Bar below nav) -->
+    <div class="mobile-phone-bar">
+        <div class="flex items-center gap-3">
+            <svg class="w-4 h-4 text-border-bronze" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                </path>
+            </svg>
+            <div class="flex flex-col">
+                <span class="text-[8px] uppercase tracking-widest text-text-metallic leading-none">Llamada de
+                    Urgencia</span>
+                <span class="text-[9px] uppercase tracking-widest text-border-bronze font-bold">Disponible 24hs</span>
+            </div>
+        </div>
+        <a href="tel:+" class="font-serif-cormorant text-xl text-cold-white tracking-widest">(310) 557-1700</a>
+    </div>
+
     <!-- A. Header -->
     <header class="fixed top-0 left-0 w-full z-50 bg-deep-black border-b border-white border-opacity-5">
         <div class="flex justify-between items-center h-24">
@@ -81,7 +98,15 @@
                 <a href="contacto.html" class="hover:text-cold-white transition-colors">Contacto</a>
             </nav>
 
-            <!-- Right: CTA Block -->
+            <!-- Hamburger Button (Mobile) -->
+            <button id="mobile-menu-toggle" class="lg:hidden pr-gutter text-cold-white focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M4 8h16M4 16h16"></path>
+                </svg>
+            </button>
+
+            <!-- Right: CTA Block (Desktop Only) -->
             <div class="nav-cta-box h-full px-10 flex flex-col justify-center text-center md:text-right">
                 <p class="text-[9px] tracking-widest uppercase text-text-metallic">Llamá para una consulta
                     confidencial</p>
@@ -91,6 +116,27 @@
                 <p class="text-[8px] tracking-[0.3em] uppercase text-border-bronze mt-1 font-bold">Disponible las 24hs
                 </p>
             </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-deep-black z-40 transform translate-x-full transition-transform duration-500 lg:hidden flex flex-col justify-center items-center space-y-8">
+            <a href="index.html"
+                class="font-serif-cormorant text-3xl text-cold-white uppercase tracking-widest">Inicio</a>
+            <a href="nosotros.html"
+                class="font-serif-cormorant text-3xl text-cold-white uppercase tracking-widest">Sobre Nosotros</a>
+            <a href="areas.html"
+                class="font-serif-cormorant text-3xl text-cold-white uppercase tracking-widest">Áreas</a>
+            <a href="testimonios.html"
+                class="font-serif-cormorant text-3xl text-cold-white uppercase tracking-widest">Testimonios</a>
+            <a href="contacto.html"
+                class="font-serif-cormorant text-3xl text-cold-white uppercase tracking-widest">Contacto</a>
+            <button id="mobile-menu-close" class="absolute top-8 right-8 text-cold-white">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
         </div>
     </header>
 
@@ -123,7 +169,7 @@
         </div>
 
         <!-- Hero Content -->
-        <div class="relative z-20 h-full flex flex-col justify-center items-center md:items-start text-center md:text-left px-gutter pt-20"
+        <div class="relative z-20 h-full flex flex-col justify-center items-start md:text-left px-gutter pt-20"
             data-aos="fade">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">
                 dirección técnica ex magistratura
@@ -140,7 +186,7 @@
     <section
         class="bg-anthracite py-section px-gutter relative z-10 border-y border-white border-opacity-5 overflow-hidden">
         <div class="bg-watermark right-[-5%] top-[10%] opacity-10">gpd.</div>
-        <div class="w-full md:max-w-[50%] text-center md:text-left relative z-10" data-aos="fade">
+        <div class="w-full md:max-w-[50%] md:text-left relative z-10" data-aos="fade">
             <h3 class="font-serif-cormorant text-5xl mb-12">Nuestra filosofía</h3>
             <div class="space-y-8 text-text-metallic font-light leading-relaxed max-w-xl text-base">
                 <p>
@@ -157,9 +203,8 @@
     <!-- Section: Impacto Público y Prensa -->
     <section class="bg-deep-black py-section border-t border-white/5 relative z-10" id="prensa">
         <div class="px-gutter mx-auto relative z-20">
-            <header class="mb-24 text-center md:text-left" data-aos="fade">
-                <p
-                    class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 text-center md:text-left">
+            <header class="mb-24 md:text-left" data-aos="fade">
+                <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 md:text-left">
                     Repercusión
                     Mediática</p>
                 <h2 class="font-serif-cormorant text-5xl font-bold text-cold-white uppercase tracking-tighter">IMPACTO
@@ -321,8 +366,8 @@
         <div class="bg-watermark left-[-5%] top-[10%] opacity-5">gpd.</div>
 
         <div class="relative z-10 max-w-5xl mx-auto">
-            <h3 class="font-serif-cormorant text-4xl md:text-6xl text-cold-white mb-20 text-center" data-aos="fade">
-                Trayectoria Pública.
+            <h3 class="font-serif-cormorant text-4xl md:text-6xl text-cold-white mb-20 md:text-center" data-aos="fade">
+                Trayectoria
             </h3>
 
             <!-- Timeline Container -->
@@ -339,7 +384,7 @@
                         class="absolute left-6 md:left-1/2 w-6 h-6 rounded-full bg-deep-black border-2 border-border-bronze transition-colors duration-300 group-hover:bg-accent-burgundy -translate-x-1/2 z-20 cursor-pointer shadow-[0_0_10px_rgba(166,137,66,0.3)] hover:shadow-[0_0_15px_rgba(140,24,42,0.8)]">
                     </a>
 
-                    <div class="w-full md:w-[45%] pl-14 md:pl-0 md:pr-10 text-center md:text-right">
+                    <div class="w-full md:w-[45%] pl-14 md:pl-0 md:pr-10 md:text-right">
                         <h4 class="text-4xl text-border-bronze mb-2"
                             style="font-family: 'Cinzel', 'Cormorant Garamond', serif;">1995-2010.</h4>
                         <h5 class="text-2xl text-cold-white mb-3"
@@ -378,7 +423,7 @@
                         class="absolute left-6 md:left-1/2 w-6 h-6 rounded-full bg-deep-black border-2 border-border-bronze transition-colors duration-300 group-hover:bg-accent-burgundy -translate-x-1/2 z-20 cursor-pointer shadow-[0_0_10px_rgba(166,137,66,0.3)] hover:shadow-[0_0_15px_rgba(140,24,42,0.8)]">
                     </a>
 
-                    <div class="w-full md:w-[45%] pl-14 md:pl-0 md:pr-10 text-center md:text-right">
+                    <div class="w-full md:w-[45%] pl-14 md:pl-0 md:pr-10 md:text-right">
                         <h4 class="text-4xl text-border-bronze mb-2"
                             style="font-family: 'Cinzel', 'Cormorant Garamond', serif;">Actualidad.</h4>
                         <h5 class="text-2xl text-cold-white mb-3"
@@ -396,7 +441,7 @@
 
     <!-- E. Dossier de Socios -->
     <section class="bg-anthracite py-hero overflow-hidden border-y border-white border-opacity-5">
-        <div class="px-gutter mb-20 text-center">
+        <div class="px-gutter mb-20 md:text-center">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">el alto mando.</p>
             <h2 class="font-serif-cormorant text-6xl font-bold tracking-tighter">DOSSIER SOCIADOS.</h2>
         </div>
@@ -411,7 +456,7 @@
                         alt="Dr. Goncebat">
                     <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                 </div>
-                <a href="nosotros.html#goncebat" class="block text-center md:text-left">
+                <a href="nosotros.html#goncebat" class="block md:text-left">
                     <h4 class="font-serif-cormorant text-3xl text-white mb-2 partner-name">Dr. Goncebat</h4>
                 </a>
                 <p class="text-border-bronze text-[10px] uppercase tracking-[0.3em] font-bold">Abogado Penalista</p>
@@ -428,7 +473,7 @@
                         alt="Dr. Palomino">
                     <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                 </div>
-                <a href="nosotros.html#palomino" class="block text-center md:text-left">
+                <a href="nosotros.html#palomino" class="block md:text-left">
                     <h4 class="font-serif-cormorant text-3xl text-white mb-2 partner-name">Dr. Palomino</h4>
                 </a>
                 <p class="text-border-bronze text-[10px] uppercase tracking-[0.3em] font-bold">Abogado Penalista</p>
@@ -445,7 +490,7 @@
                         alt="Dr. Drocchi">
                     <div class="absolute inset-0 bg-gradient-to-t from-deep-black to-transparent opacity-60"></div>
                 </div>
-                <a href="nosotros.html#drocchi" class="block text-center md:text-left">
+                <a href="nosotros.html#drocchi" class="block md:text-left">
                     <h4 class="font-serif-cormorant text-3xl text-white mb-2 partner-name">Dr. Drocchi</h4>
                 </a>
                 <p class="text-border-bronze text-[10px] uppercase tracking-[0.3em] font-bold">Abogado Penalista</p>
@@ -457,7 +502,7 @@
 
     <!-- F-0. Instituciones Vinculadas -->
     <section class="bg-deep-black py-section px-gutter border-t border-white/5 relative z-10">
-        <div class="text-center mb-16">
+        <div class="md:text-center mb-16">
             <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respaldo institucional
             </p>
             <h2 class="font-serif-cormorant text-5xl font-bold tracking-tighter text-cold-white uppercase">
@@ -492,15 +537,15 @@
             <div class="absolute inset-0 bg-deep-black/[0.88]"></div>
         </div>
 
-        <div class="relative z-10 max-w-6xl mx-auto text-center">
-            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 text-center"
+        <div class="relative z-10 max-w-6xl mx-auto md:text-center">
+            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 md:text-center"
                 data-aos="fade">áreas
                 de intervención.</p>
             <h2 class="font-serif-cormorant text-5xl md:text-7xl mb-20 uppercase tracking-tighter leading-tight"
                 data-aos="fade">jurisprudencia<br>técnica especializada.</h2>
 
             <div
-                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-16 text-sm text-text-metallic leading-loose mb-20 text-center">
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-16 text-sm text-text-metallic leading-loose mb-20 md:text-center">
                 <div data-aos="fade" class="group/area cursor-default">
                     <a href="areas.html" class="inline-block relative">
                         <h4
@@ -582,7 +627,7 @@
 
     <!-- G. El Módulo CTA -->
     <section id="crisis"
-        class="bg-accent-burgundy py-section px-gutter text-center md:text-left border-t border-white border-opacity-10">
+        class="bg-accent-burgundy py-section px-gutter md:text-left border-t border-white border-opacity-10">
         <div data-aos="fade">
             <h2 class="font-serif-cormorant text-4xl md:text-6xl tracking-tighter text-white mb-16">
                 El tiempo es el recurso más escaso en una causa penal.
@@ -612,8 +657,7 @@
 
             <!-- Right Side text -->
             <div class="w-full lg:w-[55%]" data-aos="fade">
-                <p
-                    class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 text-center md:text-left">
+                <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 md:text-left">
                     arquitectura del
                     proceso</p>
                 <h2
@@ -627,13 +671,13 @@
                         </div>
                     </div>
                 </div>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 md:text-left">
                     La investigación penal en nuestra jurisdicción inicia con la Investigación Penal Preparatoria (IPP),
                     dirigida por el Ministerio Público Fiscal. Es en esta etapa de recolección de evidencia donde el
                     Juez de Garantías define las bases de la libertad o la detención preventiva. El error estratégico en
                     las primeras horas es irreversible.
                 </p>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 md:text-left">
                     El sistema procesal bonaerense se rige por el Código Procesal Penal de la Provincia de Buenos Aires
                     (Ley 11.922), que establece un proceso acusatorio con participación activa del imputado y su defensa
                     desde el primer acto procesal. La intervención temprana de un abogado especializado no es un lujo:
@@ -641,7 +685,7 @@
                     consolidación de prueba ilegítima y resoluciones adversas difíciles de revertir en instancias
                     superiores.
                 </p>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose md:text-left">
                     Comprender la dinámica del fuero penal platense — sus usos, prácticas y criterios de los distintos
                     órganos jurisdiccionales — es una ventaja estratégica que solo se adquiere con décadas de litigación
                     presencial en cada tribunal de la jurisdicción.
@@ -655,19 +699,18 @@
         <div class="bg-watermark top-1/2 -translate-y-1/2 right-[-5%] opacity-5 z-0">gpd.</div>
         <div class="pl-gutter pr-gutter lg:pr-[35%] relative z-10">
             <div data-aos="fade">
-                <p
-                    class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 text-center md:text-left">
+                <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 md:text-left">
                     el rol de la defensa
                 </p>
                 <h2
                     class="font-serif-cormorant text-3xl md:text-4xl text-cold-white uppercase tracking-tighter mb-10 leading-tight">
                     NUESTRA ESTRATEGIA</h2>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 md:text-left">
                     No somos gestores de expedientes. Nuestra intervención consiste en auditar la legalidad del accionar
                     policial y fiscal bajo el estándar de la magistratura. Si existe un vicio de forma, una declaración
                     bajo coacción o un registro sin orden judicial, exigimos la nulidad absoluta de la prueba.
                 </p>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-12 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-12 md:text-left">
                     Cada causa penal tiene un reloj interno propio. Plazos de prescripción, vencimientos de prisión
                     preventiva, términos para ofrecer prueba y recurrir: la defensa técnica eficaz requiere un
                     conocimiento profundo del calendario procesal y la capacidad de actuar con extrema rapidez. Nuestro
@@ -686,9 +729,8 @@
     <section class="relative py-hero bg-[#0F0F12]">
         <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between px-gutter gap-16">
             <!-- Left Side text & CTA -->
-            <div class="w-full lg:w-[50%] text-center md:text-left" data-aos="fade">
-                <p
-                    class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 text-center md:text-left">
+            <div class="w-full lg:w-[50%] md:text-left" data-aos="fade">
+                <p class="font-mono text-accent-burgundy text-sm uppercase tracking-[0.4em] mb-6 md:text-left">
                     riesgo colateral</p>
                 <h2
                     class="font-serif-cormorant text-3xl md:text-4xl text-cold-white uppercase tracking-tighter mb-6 leading-tight">
@@ -701,13 +743,13 @@
                         </div>
                     </div>
                 </div>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-8 md:text-left">
                     El impacto de un proceso penal trasciende la posible pena de prisión. Una condena, e incluso un
                     procesamiento mal manejado, conlleva consecuencias permanentes: registro de antecedentes penales,
                     pérdida de licencias profesionales, inhabilitación para ejercer el comercio y embargos patrimoniales
                     destructivos.
                 </p>
-                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-12 text-center md:text-left">
+                <p class="font-sans-inter text-sm text-text-metallic leading-loose mb-12 md:text-left">
                     Las repercusiones de una causa penal se extienden mucho más allá del expediente judicial. En el
                     ámbito laboral, una imputación puede significar la suspensión o el despido con causa. En el plano
                     financiero, los embargos preventivos pueden paralizar cuentas bancarias y activos comerciales
@@ -729,23 +771,28 @@
                 <a href="contacto.html" class="hero-cta font-sans-inter inline-block">INTERVENCIÓN INMEDIATA 24HS</a>
             </div>
 
-            <!-- Right side separated images (Horizontal Grid) -->
-            <div class="w-full lg:w-[45%] grid grid-cols-2 gap-8 items-start self-start pt-4" data-aos="fade">
+            <!-- Right side separated images (Stacked on Mobile, Grid on Tablet/Desktop) -->
+            <div class="w-full lg:w-[45%] flex flex-col items-center gap-12 lg:grid lg:grid-cols-2 lg:gap-8 items-start self-start pt-4"
+                data-aos="fade">
                 <!-- Image 1 (B&W) -->
-                <div class="relative">
-                    <img src="upscaled/fuero_penal_la_plata.webp"
-                        class="w-full aspect-[4/5] object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale"
-                        alt="Fuero Penal La Plata">
-                    <!-- Animated structural vertical line -->
+                <div class="relative w-full max-w-md lg:max-w-none">
+                    <!-- Animated structural vertical line (Now above image) -->
                     <div
-                        class="absolute top-[-20px] right-[-10px] w-[1px] h-[60px] bg-border-bronze animate-draw-v opacity-40">
+                        class="absolute top-[-30px] right-[10%] w-[1px] h-[80px] bg-border-bronze animate-draw-v opacity-60 z-20">
                     </div>
+                    <img src="upscaled/fuero_penal_la_plata.webp"
+                        class="w-full aspect-[4/5] object-cover shadow-[0_30px_60px_rgba(0,0,0,0.9)] border border-white/10 grayscale relative z-10"
+                        alt="Fuero Penal La Plata">
                 </div>
 
                 <!-- Image 2 (Grayscale Strategia) -->
-                <div class="relative mt-12">
+                <div class="relative w-full max-w-md lg:max-w-none lg:mt-12">
+                    <!-- Second structural line for mobile balance -->
+                    <div
+                        class="absolute top-[-20px] left-[-10px] w-full h-[1px] bg-border-bronze opacity-30 z-20 hidden lg:block">
+                    </div>
                     <img src="upscaled/fuero_penal.png"
-                        class="w-full aspect-[4/5] object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze grayscale"
+                        class="w-full aspect-[4/5] object-cover shadow-[0_20px_50px_rgba(0,0,0,0.9)] border-2 border-border-bronze grayscale relative z-10"
                         alt="Estrategia Penal">
                 </div>
             </div>
@@ -755,8 +802,7 @@
     <!-- H. Testimonios -->
     <section class="w-full overflow-hidden relative py-section bg-anthracite border-t border-white border-opacity-5">
         <div class="px-gutter mb-16 relative z-20" data-aos="fade">
-            <p
-                class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 text-center md:text-left">
+            <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4 md:text-left">
                 reputación intacta</p>
             <h2 class="font-serif-cormorant text-5xl md:text-6xl text-white tracking-tighter uppercase font-bold">
                 Referencias
@@ -1074,7 +1120,7 @@
 
         <!-- Bottom bar -->
         <div
-            class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
+            class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-start md:items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
             <p>&copy; 2026 GPD. TODOS LOS DERECHOS RESERVADOS.</p>
             <div class="flex items-center space-x-4 text-[10px] tracking-widest uppercase mb-4 md:mb-0">
                 <a href="politicas-de-privacidad.html" class="hover:text-white">Políticas de Privacidad</a>

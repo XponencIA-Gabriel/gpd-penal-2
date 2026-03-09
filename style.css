@@ -445,6 +445,29 @@ h6,
 }
 
 /* ── Typography Background Watermarks ────────────────── */
+.mobile-phone-bar {
+    display: none;
+    width: 100%;
+    padding: 15px 8%;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 96px;
+    /* Header height (24 * 4px = 96px) */
+    left: 0;
+    z-index: 40;
+}
+
+.hamburger-btn {
+    display: none;
+}
+
+@media (max-width: 1023px) {
+    .hamburger-btn {
+        display: block;
+    }
+}
+
 .bg-watermark {
     position: absolute;
     font-family: 'Cormorant Garamond', serif;
@@ -463,14 +486,6 @@ h6,
         --space-hero: 120px;
     }
 
-    /* Centered titles on mobile */
-    h2,
-    h3,
-    h4,
-    h5,
-    .font-serif-cormorant {
-        text-align: center !important;
-    }
 
     /* Smaller margins for sections (Vertical ONLY) */
     .py-section {
@@ -486,5 +501,22 @@ h6,
     /* Video Section larger view */
     .medios-slide {
         padding: 12px 0;
+    }
+
+    /* Watermark size reduction */
+    .bg-watermark {
+        font-size: 10rem !important;
+    }
+
+    /* Mobile Header adjustments */
+    .nav-cta-box {
+        display: none !important;
+    }
+
+    /* Mobile Phone Bar */
+    .mobile-phone-bar {
+        display: flex !important;
+        background-color: #1C1F26;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 }
