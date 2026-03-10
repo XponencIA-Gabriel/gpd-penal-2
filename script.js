@@ -7,6 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // 1. Swiper Hero: Slow crossfade, non-interactive
     const heroSwiper = new Swiper('.heroSwiper', {
         effect: 'fade',
+        fadeEffect: {
+            crossFade: true
+        },
+        loop: true,
         speed: 3000,
         autoplay: {
             delay: 4000,
@@ -35,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const mediosSwiper = new Swiper('.mediosSwiper', {
         slidesPerView: 1,
         spaceBetween: 16,
-        centeredSlides: true,
+        centeredSlides: false,
         loop: false,
         navigation: {
             nextEl: '.medios-next',

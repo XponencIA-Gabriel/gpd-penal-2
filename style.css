@@ -51,10 +51,26 @@ h6,
 
 /* ── Hero: Background Image Filter ─────────────────── */
 .hero-img-filter {
-    filter: sepia(0.05) brightness(0.65) contrast(1.1);
-    transition: opacity 3s ease;
+    filter: sepia(0.05) brightness(0.85) contrast(1.1);
     object-fit: cover;
 }
+
+/* ── Hero: Per-image flex alignment ───────────────── */
+/* We enable flexbox on the slides to allow independent centering of contents */
+.swiper-slide {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Specific framing moved below general swiper rules to avoid overrides */
+/* 
+.img-hero-1 { object-position: center 20%; }
+.img-hero-2 { object-position: center 10%; }
+.img-hero-3 { object-position: center 20%; }
+.img-hero-4 { object-position: center 10%; }
+*/
 
 /* ── Hero: Atmospheric Overlay (RESTORED) ──────────── */
 /* Vignette-style: dark bottom, lighter top */
@@ -62,7 +78,7 @@ h6,
     background: linear-gradient(to bottom,
             rgba(15, 15, 18, 0.3) 0%,
             rgba(15, 15, 18, 0.5) 40%,
-            rgba(15, 15, 18, 0.92) 100%);
+            rgba(15, 15, 18, 0.90) 100%);
 }
 
 /* ── Hero Title: Unified Typography Tokens ────────── */
@@ -395,21 +411,36 @@ h6,
     object-position: center 40%;
 }
 
-.img-hero-1 {
-    object-position: center 50%;
+/* ── Hero Swiper: Specific Positioning ───────────────── */
+/* Using high specificity to override .swiper-slide img { object-position: center } */
+.heroSwiper .swiper-slide img.img-hero-1 {
+    object-position: center 90% !important;
 }
 
-.img-hero-2 {
-    object-position: center 50%;
+.heroSwiper .swiper-slide img.img-hero-2 {
+    object-position: center 10% 80% !important;
 }
 
-.img-hero-3 {
-    object-position: center 50%;
+.heroSwiper .swiper-slide img.img-hero-3 {
+    object-position: center 20% !important;
 }
 
-.img-hero-4 {
-    object-position: center 50%;
+.heroSwiper .swiper-slide img.img-hero-4 {
+    object-position: center 10% !important;
 }
+
+/* ── Section: Lo que está en juego — Image Positioning ── */
+.img-consecuencias-1 {
+    object-position: center center;
+    /* Default, adjust as needed */
+}
+
+.img-consecuencias-2 {
+    object-position: 70% 50% !important;
+    /* Ensuring the sign/important part is visible */
+}
+
+
 
 /* ── Animated Draw Lines ──────────────────────────── */
 @keyframes drawLineVertical {
@@ -449,7 +480,8 @@ h6,
     display: none;
     width: 100%;
     padding: 15px 8%;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 30px;
     align-items: center;
     position: fixed;
     top: 96px;
@@ -482,8 +514,8 @@ h6,
 
 @media (max-width: 767px) {
     :root {
-        --space-section: 80px;
-        --space-hero: 120px;
+        --space-section: 60px;
+        --space-hero: 90px;
     }
 
     /* Smaller margins for sections (Vertical ONLY) */
@@ -519,37 +551,79 @@ h6,
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 
-    /* ── Mobile: Section Title Standardization ───────── */
-    /* Clamp all large headings that may overflow narrow screens */
+    /* ── BOUTIQUE: Tight leading on all headings ───────── */
     h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
+    h2 {
+        line-height: 1 !important;
         max-width: 100%;
         word-break: break-word;
     }
 
+    h3,
+    h4,
+    h5,
+    h6 {
+        line-height: 1.1 !important;
+        max-width: 100%;
+        word-break: break-word;
+    }
+
+    /* ── Proportional subtitle/label scaling ───────────── */
+    h3 {
+        font-size: 1.4rem !important;
+    }
+
+    h4 {
+        font-size: 1.15rem !important;
+    }
+
+    /* Labels: monospaced uppercase text */
+    .font-mono,
+    p[class*="tracking-[0.4em]"],
+    p[class*="tracking-[0.5em]"] {
+        font-size: 0.65rem !important;
+    }
+
+    /* Body text slightly smaller */
+    .font-sans-inter.text-sm {
+        font-size: 0.8rem !important;
+    }
+
     /* Unified section title treatment on mobile */
     .section-title-mobile {
-        font-size: 2.5rem !important;
+        font-size: 2.2rem !important;
         line-height: 1 !important;
         letter-spacing: -0.04em !important;
         max-width: 100% !important;
         overflow-wrap: break-word !important;
     }
 
-    /* Cormorant titles that overflow (e.g. hero-title) */
+    /* Hero title: Boutique editorial size */
     .hero-title {
-        font-size: 2.8rem !important;
+        font-size: 2.6rem !important;
+        line-height: 0.95 !important;
         max-width: 100% !important;
         word-break: break-word !important;
     }
 
     /* ── Mobile: Footer smaller padding ─────────────── */
     .footer-spacious {
-        padding: 60px 5% 40px 5% !important;
+        padding: 40px 5% 24px 5% !important;
+    }
+
+    .footer-spacious h4 {
+        margin-bottom: 16px !important;
+        font-size: 0.65rem !important;
+    }
+
+    .footer-spacious ul {
+        gap: 4px !important;
+    }
+
+    .footer-spacious p,
+    .footer-spacious a,
+    .footer-spacious li {
+        font-size: 0.7rem !important;
     }
 
     /* ── Mobile: Nav Logo slightly larger ───────────── */
@@ -579,13 +653,70 @@ h6,
         width: 100% !important;
         z-index: 10 !important;
         position: relative !important;
+        padding: 24px !important;
+    }
+
+    /* ── Mobile: Contact form inputs smaller ──────────── */
+    .contact-form-wrapper input,
+    .contact-form-wrapper select,
+    .contact-form-wrapper textarea {
+        padding: 14px 16px !important;
+        padding-top: 22px !important;
+        font-size: 0.8rem !important;
+    }
+
+    .contact-form-wrapper h3 {
+        font-size: 2rem !important;
+    }
+
+    .contact-form-wrapper .hero-cta {
+        padding: 14px 24px !important;
+        font-size: 0.7rem !important;
+    }
+
+    /* ── Mobile: Testimonials smaller ─────────────────── */
+    .testimoniosSwiper .swiper-slide {
+        padding: 24px !important;
+    }
+
+    .testimoniosSwiper p.font-serif-cormorant {
+        font-size: 1.2rem !important;
+    }
+
+    /* ── Mobile: WhatsApp button wider, centered ─────── */
+    #wa-toggle {
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
+        width: auto !important;
+        height: auto !important;
+        border-radius: 999px !important;
+        padding: 14px 32px !important;
+        gap: 10px !important;
+    }
+
+    #wa-toggle svg {
+        width: 22px !important;
+        height: 22px !important;
+    }
+
+    #wa-toggle .wa-mobile-label {
+        display: inline !important;
+    }
+
+    /* Hide the chat box on mobile entirely */
+    #wa-box {
+        display: none !important;
     }
 }
+
 
 /* Image Offset Block Utility */
 .img-offset-block {
     position: relative;
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100%;
 }
 
@@ -596,17 +727,10 @@ h6,
     right: -25px;
     width: 100%;
     height: 100%;
-    background-color: #A68942;
-    opacity: 0.25;
+    background-color: #8C182A;
+    opacity: 1;
     z-index: 0;
     pointer-events: none;
-    transition: all 0.5s ease;
-}
-
-.img-offset-block:hover::after {
-    top: 15px;
-    right: -15px;
-    opacity: 0.4;
 }
 
 .img-offset-block .relative.z-10 {
