@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const heroSwiper = new Swiper('.heroSwiper', {
         effect: 'fade',
         fadeEffect: {
-            crossFade: true
+            crossFade: false
         },
         loop: true,
         speed: 3000,

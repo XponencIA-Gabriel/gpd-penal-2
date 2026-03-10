@@ -1,0 +1,174 @@
+﻿diff --git a/style.css b/style.css
+index 0b562ad..5bd8dd3 100644
+--- a/style.css
++++ b/style.css
+@@ -1,5 +1,5 @@
+ /* =====================================================
+-   GPD. PENAL ÔÇö Global Styles
++   GPD PENAL ÔÇö Global Styles
+    Color palette:
+      Deep Black:    #0F0F12
+      Anthracite:    #1C1F26
+@@ -53,6 +53,7 @@ h6,
+ .hero-img-filter {
+     filter: sepia(0.05) brightness(0.85) contrast(1.1);
+     object-fit: cover;
++    background-color: #0F0F12;
+ }
+ 
+ /* ÔöÇÔöÇ Hero: Per-image flex alignment ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
+@@ -62,6 +63,8 @@ h6,
+     align-items: center;
+     justify-content: center;
+     overflow: hidden;
++    background-color: #0F0F12;
++    /* Base color for solid transitions */
+ }
+ 
+ /* Specific framing moved below general swiper rules to avoid overrides */
+@@ -73,14 +76,15 @@ h6,
+ */
+ 
+ /* ÔöÇÔöÇ Hero: Atmospheric Overlay (RESTORED) ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
+-/* Vignette-style: dark bottom, lighter top */
+ .hero-overlay {
+-    background: linear-gradient(to bottom,
+-            rgba(15, 15, 18, 0.3) 0%,
+-            rgba(15, 15, 18, 0.5) 40%,
+-            rgba(15, 15, 18, 0.90) 100%);
++    position: absolute;
++    inset: 0;
++    background: linear-gradient(to bottom, rgba(15, 15, 18, 0.4) 0%, rgba(15, 15, 18, 0.95) 100%);
++    z-index: 20;
++    pointer-events: none;
+ }
+ 
++
+ /* ÔöÇÔöÇ Hero Title: Unified Typography Tokens ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
+ :root {
+     --hero-title-size: 5rem;
+@@ -90,14 +94,14 @@ h6,
+ 
+ @media (min-width: 768px) {
+     :root {
+-        --hero-title-size: 6rem;
++        --hero-title-size: 5rem;
+         /* High-end editorial size */
+     }
+ }
+ 
+ @media (min-width: 1280px) {
+     :root {
+-        --hero-title-size: 7.5rem;
++        --hero-title-size: 6rem;
+         /* Premium large screen size */
+     }
+ }
+@@ -110,6 +114,7 @@ h6,
+     letter-spacing: -0.05em;
+     line-height: 0.9;
+     font-weight: 700;
++    font-variant-numeric: lining-nums;
+ }
+ 
+ @media (min-width: 768px) {
+@@ -118,6 +123,50 @@ h6,
+     }
+ }
+ 
++/* ÔöÇÔöÇ Unified Section Titles ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
++.section-title-standard {
++    font-family: 'Cormorant Garamond', serif !important;
++    font-size: 3rem;
++    /* text-5xl equivalent */
++    text-transform: uppercase;
++    letter-spacing: -0.05em;
++    /* tracking-tighter */
++    line-height: 1.25;
++    /* leading-tight */
++    margin-bottom: 5rem;
++    /* mb-20 equivalent */
++    font-weight: 700;
++    color: #F2F2F2;
++}
++
++@media (min-width: 1024px) {
++    .section-title-standard {
++        font-size: 4.5rem;
++        /* text-7xl equivalent */
++    }
++}
++
++/* ÔöÇÔöÇ Sub-block Titles (smaller than main section titles) ÔöÇÔöÇ */
++/* Used for 'EL SISTEMA PENAL', 'NUESTRA ESTRATEGIA', 'LO QUE EST├ü EN JUEGO' */
++.section-title-sub {
++    font-family: 'Cormorant Garamond', serif;
++    font-size: 1.875rem;
++    /* text-3xl */
++    font-weight: 700;
++    color: #F2F2F2;
++    text-transform: uppercase;
++    letter-spacing: -0.03em;
++    line-height: 1.1;
++    margin-bottom: 1rem;
++}
++
++@media (min-width: 768px) {
++    .section-title-sub {
++        font-size: 2.25rem;
++        /* text-4xl */
++    }
++}
++
+ /* ÔöÇÔöÇ CTA Button: Metallic Shimmer ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
+ .hero-cta {
+     position: relative;
+@@ -411,14 +460,18 @@ h6,
+     object-position: center 40%;
+ }
+ 
+-/* ÔöÇÔöÇ Hero Swiper: Specific Positioning ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
+-/* Using high specificity to override .swiper-slide img { object-position: center } */
++.heroSwiper {
++    background-color: #0F0F12 !important;
++}
++
++/* ÔöÇÔöÇ Hero Swiper: Responsive Positioning ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
++/* Mobile (Default) */
+ .heroSwiper .swiper-slide img.img-hero-1 {
+-    object-position: center 90% !important;
++    object-position: center 10% !important;
+ }
+ 
+ .heroSwiper .swiper-slide img.img-hero-2 {
+-    object-position: center 10% 80% !important;
++    object-position: center 10% !important;
+ }
+ 
+ .heroSwiper .swiper-slide img.img-hero-3 {
+@@ -429,6 +482,25 @@ h6,
+     object-position: center 10% !important;
+ }
+ 
++/* Desktop (Large Screens) */
++@media (min-width: 1024px) {
++    .heroSwiper .swiper-slide img.img-hero-1 {
++        object-position: center 90% !important;
++    }
++
++    .heroSwiper .swiper-slide img.img-hero-2 {
++        object-position: center 40% !important;
++    }
++
++    .heroSwiper .swiper-slide img.img-hero-3 {
++        object-position: center 30% !important;
++    }
++
++    .heroSwiper .swiper-slide img.img-hero-4 {
++        object-position: center 20% !important;
++    }
++}
++
+ /* ÔöÇÔöÇ Section: Lo que est├í en juego ÔÇö Image Positioning ÔöÇÔöÇ */
+ .img-consecuencias-1 {
+     object-position: center center;

@@ -1,5 +1,5 @@
 /* =====================================================
-   GPD. PENAL — Global Styles
+   GPD PENAL — Global Styles
    Color palette:
      Deep Black:    #0F0F12
      Anthracite:    #1C1F26
@@ -73,13 +73,14 @@ h6,
 */
 
 /* ── Hero: Atmospheric Overlay (RESTORED) ──────────── */
-/* Vignette-style: dark bottom, lighter top */
 .hero-overlay {
-    background: linear-gradient(to bottom,
-            rgba(15, 15, 18, 0.3) 0%,
-            rgba(15, 15, 18, 0.5) 40%,
-            rgba(15, 15, 18, 0.90) 100%);
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(15, 15, 18, 0.4) 0%, rgba(15, 15, 18, 0.95) 100%);
+    z-index: 20;
+    pointer-events: none;
 }
+
 
 /* ── Hero Title: Unified Typography Tokens ────────── */
 :root {
@@ -90,14 +91,14 @@ h6,
 
 @media (min-width: 768px) {
     :root {
-        --hero-title-size: 6rem;
+        --hero-title-size: 5rem;
         /* High-end editorial size */
     }
 }
 
 @media (min-width: 1280px) {
     :root {
-        --hero-title-size: 7.5rem;
+        --hero-title-size: 6rem;
         /* Premium large screen size */
     }
 }
@@ -110,11 +111,56 @@ h6,
     letter-spacing: -0.05em;
     line-height: 0.9;
     font-weight: 700;
+    font-variant-numeric: lining-nums;
 }
 
 @media (min-width: 768px) {
     .hero-title {
         font-size: var(--hero-title-size) !important;
+    }
+}
+
+/* ── Unified Section Titles ────────────────────────── */
+.section-title-standard {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 3rem;
+    /* text-5xl equivalent */
+    text-transform: uppercase;
+    letter-spacing: -0.05em;
+    /* tracking-tighter */
+    line-height: 1.25;
+    /* leading-tight */
+    margin-bottom: 5rem;
+    /* mb-20 equivalent */
+    font-weight: 700;
+    color: #F2F2F2;
+}
+
+@media (min-width: 1024px) {
+    .section-title-standard {
+        font-size: 4.5rem;
+        /* text-7xl equivalent */
+    }
+}
+
+/* ── Sub-block Titles (smaller than main section titles) ── */
+/* Used for 'EL SISTEMA PENAL', 'NUESTRA ESTRATEGIA', 'LO QUE ESTÁ EN JUEGO' */
+.section-title-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.875rem;
+    /* text-3xl */
+    font-weight: 700;
+    color: #F2F2F2;
+    text-transform: uppercase;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+    .section-title-sub {
+        font-size: 2.25rem;
+        /* text-4xl */
     }
 }
 
@@ -407,18 +453,18 @@ h6,
     object-position: center 40%;
 }
 
+/* ── Hero Swiper: Responsive Positioning ───────────────── */
+/* Mobile (Default) */
+.heroSwiper .swiper-slide img.img-hero-1 {
+    object-position: center 10% !important;
+}
+
 .img-press-5 {
     object-position: center 40%;
 }
 
-/* ── Hero Swiper: Specific Positioning ───────────────── */
-/* Using high specificity to override .swiper-slide img { object-position: center } */
-.heroSwiper .swiper-slide img.img-hero-1 {
-    object-position: center 90% !important;
-}
-
 .heroSwiper .swiper-slide img.img-hero-2 {
-    object-position: center 10% 80% !important;
+    object-position: center 10% !important;
 }
 
 .heroSwiper .swiper-slide img.img-hero-3 {
@@ -427,6 +473,25 @@ h6,
 
 .heroSwiper .swiper-slide img.img-hero-4 {
     object-position: center 10% !important;
+}
+
+/* Desktop (Large Screens) */
+@media (min-width: 1024px) {
+    .heroSwiper .swiper-slide img.img-hero-1 {
+        object-position: center 90% !important;
+    }
+
+    .heroSwiper .swiper-slide img.img-hero-2 {
+        object-position: center 40% !important;
+    }
+
+    .heroSwiper .swiper-slide img.img-hero-3 {
+        object-position: center 30% !important;
+    }
+
+    .heroSwiper .swiper-slide img.img-hero-4 {
+        object-position: center 20% !important;
+    }
 }
 
 /* ── Section: Lo que está en juego — Image Positioning ── */
