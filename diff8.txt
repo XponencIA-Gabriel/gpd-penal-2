@@ -1,0 +1,64 @@
+﻿diff --git a/index.html b/index.html
+index 849d3b2..37f4b81 100644
+--- a/index.html
++++ b/index.html
+@@ -622,11 +622,13 @@
+     <section id="crisis"
+         class="bg-accent-burgundy py-section px-gutter text-center border-t border-white border-opacity-10">
+         <div data-aos="fade" class="flex flex-col items-center justify-center">
+-            <h2 class="font-serif-cormorant text-4xl md:text-6xl tracking-tighter text-white mb-16 mx-auto max-w-5xl">
++            <h2
++                class="font-serif-cormorant text-4xl md:text-6xl tracking-tighter text-white mb-8 md:mb-16 mx-auto max-w-5xl">
+                 El tiempo es el recurso m├ís escaso en una causa penal
+             </h2>
+             <a href="tel:+" class="hero-cta font-sans-inter bg-deep-black">INTERVENCI├ôN INMEDIATA 24HS</a>
+         </div>
++
+     </section>
+ 
+     <!-- Manual de Defensa T├®cnica -->
+@@ -727,7 +729,7 @@
+                     LO QUE EST├ü EN JUEGO</h2>
+                 <div class="relative w-full h-[20px] -mt-[5px] mb-[6px] group cursor-pointer z-50">
+                     <div
+-                        class="absolute left-0 top-1/2 -translate-y-1/2 h-[1px] w-[115%] group-hover:w-[130%] transition-all duration-700">
++                        class="absolute left-0 top-1/2 -translate-y-1/2 h-[1px] w-[120%] group-hover:w-[130%] transition-all duration-700">
+                         <div
+                             class="absolute left-0 top-0 h-full w-full bg-border-bronze opacity-60 group-hover:opacity-100 group-hover:bg-accent-burgundy group-hover:shadow-[0_0_15px_rgba(140,24,42,0.8)] transition-all duration-700 animate-draw-h">
+                         </div>
+@@ -958,7 +960,7 @@
+                         inmediata</p>
+                     <h3
+                         class="font-serif-cormorant text-4xl text-white uppercase font-bold tracking-tighter leading-none">
+-                        L├ìNEA DIRECTA<br>DE CRISIS.</h3>
++                        L├ìNEA DIRECTA</h3>
+                 </div>
+                 <a href="tel:+542217000000"
+                     class="hero-cta font-sans-inter w-full py-5 mb-4 flex items-center justify-center gap-3 text-sm">
+@@ -967,7 +969,7 @@
+                             d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                         </path>
+                     </svg>
+-                    LLAMAR AL ESTUDIO AHORA
++                    LLAMAR AHORA
+                 </a>
+                 <a href="https://wa.me/5492217000000"
+                     class="hero-cta font-sans-inter bg-deep-black w-full py-5 flex items-center justify-center gap-3 text-sm border border-white/10">
+@@ -975,7 +977,7 @@
+                         <path
+                             d="M12.01 2.005c-5.46 0-9.89 4.43-9.89 9.89 0 1.74.46 3.42 1.32 4.93L2 21.925l5.24-1.4c1.46.79 3.1 1.21 4.77 1.21 5.46 0 9.89-4.43 9.89-9.89 0-5.46-4.43-9.89-9.89-9.89zm5.73 14.16c-.24.68-1.38 1.25-1.95 1.34-.52.08-1.18.15-3.53-.82-2.83-1.17-4.66-4.11-4.8-4.3-.14-.19-1.15-1.53-1.15-2.92 0-1.39.72-2.07.98-2.36.26-.29.56-.36.75-.36.19 0 .38 0 .54.01.17.01.4-.06.63.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.15.17-.31.36-.45.5-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.19 1.06 2.18 1.39 2.49 1.54.31.15.5.12.68-.06.18-.18.79-.92.99-1.24.2-.31.4-.26.68-.15.28.11 1.78.84 2.08.99.3.15.5.23.58.36.08.13.08.76-.16 1.44z" />
+                     </svg>
+-                    ABRIR CHAT CIFRADO (WhatsApp)
++                    ABRIR CHAT (WhatsApp)
+                 </a>
+             </div>
+ 
+@@ -984,7 +986,7 @@
+                 data-aos="fade">
+                 <p class="font-sans-inter text-border-bronze text-xs uppercase tracking-[0.5em] mb-4">respuesta
+                     inmediata.</p>
+-                <h2 class="section-title-standard" data-aos="fade">Impacto P├║blico<br>y Prensa</h2>
++                <h2 class="section-title-standard" data-aos="fade">CONTACTO</h2>
+                 <p class="text-text-metallic text-sm md:text-base mb-10 leading-relaxed font-light italic">
+                     Si usted o un ser querido necesita asistencia, cont├íctenos de la forma m├ís conveniente, ya sea
+                     llamando al <a href="tel:+542217000000"
