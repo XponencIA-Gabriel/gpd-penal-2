@@ -86,7 +86,8 @@ h6,
 :root {
     --hero-title-size: 5rem;
     /* Default for desktop */
-    --hero-title-size-mobile: 3.5rem;
+    --hero-title-size-mobile: clamp(3rem, 12vw, 4rem);
+    /* Fluid size for mobile. Increased minimum bound so "DEFENSA PENAL" looks large enough */
 }
 
 @media (min-width: 768px) {
@@ -123,31 +124,32 @@ h6,
 /* ── Unified Section Titles ────────────────────────── */
 .section-title-standard {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: 3rem;
-    /* text-5xl equivalent */
+    font-size: clamp(3.2rem, 12vw, 4.5rem) !important;
+    /* Fluid size: scales dynamically based on screen width for maximum impact */
     text-transform: uppercase;
     letter-spacing: -0.05em;
     /* tracking-tighter */
-    line-height: 1.25;
-    /* leading-tight */
-    margin-bottom: 5rem;
-    /* mb-20 equivalent */
+    line-height: 1.1;
+    /* leading-tight adjusted for larger text */
+    margin-bottom: 4rem;
     font-weight: 700;
     color: #F2F2F2;
 }
 
 @media (min-width: 1024px) {
     .section-title-standard {
-        font-size: 4.5rem;
-        /* text-7xl equivalent */
+        font-size: clamp(4rem, 6vw, 5.5rem) !important;
+        /* Prevent overflow inside fixed-width columns while scaling up gracefully */
+        margin-bottom: 5rem;
     }
 }
+
 
 /* ── Sub-block Titles (smaller than main section titles) ── */
 /* Used for 'EL SISTEMA PENAL', 'NUESTRA ESTRATEGIA', 'LO QUE ESTÁ EN JUEGO' */
 .section-title-sub {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 1.875rem;
+    font-size: 1.875rem !important;
     /* text-3xl */
     font-weight: 700;
     color: #F2F2F2;
@@ -663,13 +665,13 @@ h6,
         overflow-wrap: break-word !important;
     }
 
-    /* Hero title: Boutique editorial size */
+    /* Hero title: Boutique editorial size (Handled by fluid clamp now) */
     .hero-title {
-        font-size: 2.6rem !important;
         line-height: 0.95 !important;
         max-width: 100% !important;
         word-break: break-word !important;
     }
+
 
     /* ── Mobile: Footer smaller padding ─────────────── */
     .footer-spacious {
