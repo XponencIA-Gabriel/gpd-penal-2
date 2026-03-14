@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 
 <head>
@@ -58,7 +58,7 @@
         <div class="flex items-center gap-3">
             <svg class="w-4 h-4 text-border-bronze" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257(1-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
                 </path>
             </svg>
             <div class="flex flex-col">
@@ -170,19 +170,18 @@
                             <textarea rows="6"
                                 class="bg-anthracite border border-white border-opacity-10 p-4 text-cold-white focus:border-border-bronze outline-none transition-all"></textarea>
                         </div>
-                        <button type="submit" class="hero-cta w-full py-6 mt-6 border border-white/10">Enviar
-                            Mensaje</button>
+                        <button type="submit" class="hero-cta w-full py-6 mt-6 border border-white/10">Enviar Mensaje</button>
                     </form>
                 </div>
 
                 <!-- Right: Details -->
-                <div data-aos="fade" data-aos-delay="200">
-                    <div class="space-y-12">
+                <div class="contact-info-grid" data-aos="fade" data-aos-delay="200">
+                    <div class="space-y-6 md:space-y-12">
                         <div>
                             <h4
-                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[7px] md:text-[11px] mb-2 md:mb-4">
                                 Sede única</h4>
-                            <p class="text-text-metallic text-sm leading-loose tracking-widest">
+                            <p class="text-text-metallic text-xs md:text-sm leading-loose tracking-widest">
                                 Av. 1 1100, Casco Urbano<br>
                                 La Plata<br>
                                 Buenos Aires, AR 1900
@@ -190,19 +189,19 @@
                         </div>
                         <div>
                             <h4
-                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[7px] md:text-[11px] mb-2 md:mb-4">
                                 Horarios de Atención</h4>
-                            <p class="text-text-metallic text-sm leading-loose tracking-widest uppercase">
+                            <p class="text-text-metallic text-xs md:text-sm leading-loose tracking-widest uppercase">
                                 Presencial: Lunes a Viernes 09:00 - 18:00<br>
                                 <span class="text-border-bronze font-bold">Urgencias Penales: 24 Horas / 365 Días</span>
                             </p>
                         </div>
                         <div>
                             <h4
-                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[11px] mb-4">
+                                class="font-sans-inter text-white font-bold uppercase tracking-[0.3em] text-[7px] md:text-[11px] mb-2 md:mb-4">
                                 Contacto Directo</h4>
                             <a href="tel:+542217000000"
-                                class="font-serif-cormorant text-4xl text-cold-white hover:text-border-bronze transition-colors tracking-tighter">(221)
+                                class="font-serif-cormorant text-2xl sm:text-3xl md:text-4xl text-cold-white hover:text-border-bronze transition-colors tracking-tighter leading-none">(221)
                                 7000 0000</a>
                         </div>
                     </div>
@@ -284,7 +283,7 @@
 
         <!-- Bottom bar -->
         <div
-            class="relative z-10 mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-start md:items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
+            class="relative z-10 mt-6 md:mt-20 pt-10 border-t border-white border-opacity-5 flex flex-col md:flex-row justify-between items-start md:items-center text-[9px] tracking-[0.3em] font-sans-inter text-text-metallic uppercase">
             <p>&copy; 2026 DROCCHI, GONCEBAT, PALOMINO AMADEO & ASOCIADOS. TODOS LOS DERECHOS RESERVADOS.</p>
             <div class="flex items-center space-x-4 text-[10px] tracking-widest uppercase mb-4 md:mb-0">
                 <a href="politicas-de-privacidad.html" class="hover:text-white">Políticas de Privacidad</a>
@@ -294,10 +293,13 @@
         </div>
     </footer>
 
+
+    <!-- External JS Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ duration: 1200, once: true });
-    </script>
+
+    <!-- Custom Modular Scripts -->
+    <script src="script.js"></script>
 
     <!-- ========================================== -->
     <!-- WIDGET LLAMADA DE URGENCIA 24HS            -->
@@ -315,14 +317,6 @@
             class="text-[#0F0F12] font-semibold text-[11px] lg:text-xs uppercase tracking-[0.2em] font-sans-inter mt-[2px]">Línea
             de urgencia 24hs</span>
     </a>
-
-    <script src="script.js"></script>
 </body>
 
 </html>
-
-
-
-
-
-

@@ -620,10 +620,46 @@ h6,
         gap: 4px !important;
     }
 
+    /* Reducción para el Footer (Soberbio pero legible) */
+    .footer-spacious h4 {
+        font-size: 0.6rem !important;
+        margin-bottom: 6px !important;
+        letter-spacing: 0.2em !important;
+    }
+
     .footer-spacious p,
-    .footer-spacious a,
+    .footer-spacious a:not([href^="tel:"]),
     .footer-spacious li {
         font-size: 0.7rem !important;
+        line-height: 1.5 !important;
+        letter-spacing: 0.05em !important;
+    }
+
+    /* Tamaño de teléfono prominente en footer y body */
+    .footer-spacious a[href^="tel:"],
+    .contact-info-grid a[href^="tel:"] {
+        font-size: 2.25rem !important; /* ~36px para impacto visual */
+        line-height: 1.1 !important;
+        display: block;
+        margin-top: 5px;
+    }
+
+    /* Reducción ultra-extrema para el cuerpo de Contacto (Minimalista) */
+    .contact-info-grid h4 {
+        font-size: 0.45rem !important; /* ~7px */
+        margin-bottom: 2px !important;
+        letter-spacing: 0.1em !important;
+        opacity: 0.8;
+    }
+
+    .contact-info-grid p {
+        font-size: 0.65rem !important; /* ~10px */
+        line-height: 1.4 !important;
+        letter-spacing: 0.02em !important;
+    }
+
+    .contact-info-grid .space-y-12 {
+        gap: 0.75rem !important; /* Espacio mínimo entre bloques */
     }
 
     /* ÔöÇÔöÇ Mobile: Nav Logo slightly larger ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ */
