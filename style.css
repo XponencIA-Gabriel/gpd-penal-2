@@ -1,11 +1,11 @@
-/* =====================================================
-   GPD PENAL — Global Styles
+﻿/* =====================================================
+   GPD PENAL â€” Global Styles
    Color palette:
      Deep Black:    #0F0F12
      Anthracite:    #1C1F26
      Cold White:    #F2F2F2
-     Accent Burguñdy: #8C182A  ← ACCENTS ONLY (lines, labels, btn bg, highlights)
-     Border Bronze: #A68942
+     Accent BurguÃ±dy: #8C182A  â† ACCENTS ONLY (lines, labels, btn bg, highlights)
+     Border Bronze: #B39536
      Text Metallic: #A6ABB6
    ===================================================== */
 
@@ -22,7 +22,7 @@
     --space-hero: 240px;
 }
 
-/* ── Typography ─────────────────────────────────────── */
+/* â”€â”€ Typography â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 /* Only use Cormorant Garamond (headings) and Inter (body). Never Arial, serif, or Cinzel. */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;700&display=swap');
 
@@ -49,13 +49,13 @@ h6,
     color: #F2F2F2;
 }
 
-/* ── Hero: Background Image Filter ─────────────────── */
+/* â”€â”€ Hero: Background Image Filter â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hero-img-filter {
     filter: sepia(0.05) brightness(0.85) contrast(1.1);
     object-fit: cover;
 }
 
-/* ── Hero: Per-image flex alignment ───────────────── */
+/* â”€â”€ Hero: Per-image flex alignment â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 /* We enable flexbox on the slides to allow independent centering of contents */
 .swiper-slide {
     display: flex !important;
@@ -72,7 +72,7 @@ h6,
 .img-hero-4 { object-position: center 10%; }
 */
 
-/* ── Hero: Atmospheric Overlay (RESTORED) ──────────── */
+/* â”€â”€ Hero: Atmospheric Overlay (RESTORED) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hero-overlay {
     position: absolute;
     inset: 0;
@@ -82,7 +82,7 @@ h6,
 }
 
 
-/* ── Hero Title: Unified Typography Tokens ────────── */
+/* â”€â”€ Hero Title: Unified Typography Tokens â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 :root {
     --hero-title-size: 5rem;
     /* Default for desktop */
@@ -121,10 +121,10 @@ h6,
     }
 }
 
-/* ── Unified Section Titles ────────────────────────── */
+/* â”€â”€ Unified Section Titles â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .section-title-standard {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: clamp(3.2rem, 12vw, 4.5rem) !important;
+    font-size: clamp(2rem, 10vw, 4.5rem) !important;
     /* Fluid size: scales dynamically based on screen width for maximum impact */
     text-transform: uppercase;
     letter-spacing: -0.05em;
@@ -145,8 +145,8 @@ h6,
 }
 
 
-/* ── Sub-block Titles (smaller than main section titles) ── */
-/* Used for 'EL SISTEMA PENAL', 'NUESTRA ESTRATEGIA', 'LO QUE ESTÁ EN JUEGO' */
+/* â”€â”€ Sub-block Titles (smaller than main section titles) â”€â”€ */
+/* Used for 'EL SISTEMA PENAL', 'NUESTRA ESTRATEGIA', 'LO QUE ESTÃ EN JUEGO' */
 .section-title-sub {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.875rem !important;
@@ -166,7 +166,7 @@ h6,
     }
 }
 
-/* ── CTA Button: Metallic Shimmer ───────────────────── */
+/* â”€â”€ CTA Button: Metallic Shimmer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hero-cta {
     position: relative;
     overflow: hidden;
@@ -184,7 +184,7 @@ h6,
     justify-content: center;
     text-align: center;
     transition: background 0.36s ease-in-out, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-    border: 1px solid rgba(166, 137, 66, 0.3);
+    border: 1px solid rgba(179, 149, 54, 0.3);
 }
 
 .hero-cta:hover {
@@ -221,7 +221,7 @@ h6,
             transparent);
 }
 
-/* ── Footer: Stein & Markus Inspired ───────────────── */
+/* â”€â”€ Footer: Stein & Markus Inspired â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .footer-spacious {
     position: relative;
     padding: 120px 8% 60px 8%;
@@ -261,7 +261,7 @@ h6,
     position: absolute;
     top: 0;
     right: 0;
-    background: #A68942;
+    background: #B39536;
     color: #F2F2F2;
     padding: 15px 30px;
     font-size: 11px;
@@ -273,17 +273,17 @@ h6,
 }
 
 .btn-top:hover {
-    background: #8a7035;
+    background: #967c2d;
 }
 
-/* ── Overlap Lines (Jurisprudencia Section) ─────────── */
+/* â”€â”€ Overlap Lines (Jurisprudencia Section) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .overlap-line {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    border: 1px solid rgba(166, 137, 66, 0.4);
+    border: 1px solid rgba(179, 149, 54, 0.4);
     pointer-events: none;
     z-index: 5;
     transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
@@ -305,7 +305,7 @@ h6,
     transform: translate(11px, 11px);
 }
 
-/* ── Partners: Hover Glow ─────────────────────────── */
+/* â”€â”€ Partners: Hover Glow â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .partner-name {
     transition: text-shadow 0.36s ease-in-out, color 0.24s ease-in-out;
 }
@@ -321,28 +321,28 @@ h6,
     /* Increased spacing for better "air" */
 }
 
-/* ── WhatsApp Pulse Animation — 3 pulses, then rests ── */
+/* â”€â”€ WhatsApp Pulse Animation â€” 3 pulses, then rests â”€â”€ */
 @keyframes wa-pulse {
 
     0%,
     100% {
         transform: scale(1);
-        box-shadow: 0 4px 20px rgba(166, 137, 66, 0.25);
+        box-shadow: 0 4px 20px rgba(179, 149, 54, 0.25);
     }
 
     50% {
         transform: scale(1.05);
-        box-shadow: 0 4px 28px rgba(166, 137, 66, 0.4);
+        box-shadow: 0 4px 28px rgba(179, 149, 54, 0.4);
     }
 }
 
 .wa-pulse {
-    /* 3 pulses × 1.6s each = 4.8s active, then 8s pause via delay trick */
+    /* 3 pulses Ã— 1.6s each = 4.8s active, then 8s pause via delay trick */
     animation: wa-pulse 1.6s ease-in-out 3;
     animation-delay: 1s;
 }
 
-/* ── Infinite Marquee Testimonials ────────────────────── */
+/* â”€â”€ Infinite Marquee Testimonials â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 @keyframes marquee {
     from {
         transform: translateX(0);
@@ -357,7 +357,7 @@ h6,
     animation: marquee 50s linear infinite;
 }
 
-/* ── Custom Swiper Arrows ─────────────────────────── */
+/* â”€â”€ Custom Swiper Arrows â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .swiper-button-next,
 .swiper-button-prev {
     color: #F2F2F2 !important;
@@ -382,7 +382,7 @@ h6,
     transform: scale(1.03);
 }
 
-/* ── Swiper Cinematic Framing — 8px Grid Compatible ── */
+/* â”€â”€ Swiper Cinematic Framing â€” 8px Grid Compatible â”€â”€ */
 .swiper-slide {
     display: flex;
     justify-content: center;
@@ -399,12 +399,12 @@ h6,
     width: 100%;
     height: 100%;
     object-fit: cover;
-    /* Mantenemos cover para estética editorial, pero centrado por flex */
+    /* Mantenemos cover para estÃ©tica editorial, pero centrado por flex */
     object-position: center;
     transition: transform 0.64s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Para imágenes con tamaño irregular (Método 2 sugerido) */
+/* Para imÃ¡genes con tamaÃ±o irregular (MÃ©todo 2 sugerido) */
 .img-contain {
     object-fit: contain !important;
 }
@@ -424,7 +424,7 @@ h6,
     /* Focus on the upper third (faces) */
 }
 
-/* ── Individual Asset Framing (Manual Control) ────── */
+/* â”€â”€ Individual Asset Framing (Manual Control) â”€â”€â”€â”€â”€â”€ */
 /* Use these classes to fine-tune each image independently */
 
 .img-partner-1 {
@@ -455,7 +455,7 @@ h6,
     object-position: center 40%;
 }
 
-/* ── Hero Swiper: Responsive Positioning ───────────────── */
+/* â”€â”€ Hero Swiper: Responsive Positioning â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 /* Mobile (Default) */
 .heroSwiper .swiper-slide img.img-hero-1 {
     object-position: center 10% !important;
@@ -496,7 +496,7 @@ h6,
     }
 }
 
-/* ── Section: Lo que está en juego — Image Positioning ── */
+/* â”€â”€ Section: Lo que estÃ¡ en juego â€” Image Positioning â”€â”€ */
 .img-consecuencias-1 {
     object-position: center center;
     /* Default, adjust as needed */
@@ -509,7 +509,7 @@ h6,
 
 
 
-/* ── Animated Draw Lines ──────────────────────────── */
+/* â”€â”€ Animated Draw Lines â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 @keyframes drawLineVertical {
     0% {
         height: 0;
@@ -542,7 +542,7 @@ h6,
     animation: drawLineHorizontal 1.8s ease-in-out forwards;
 }
 
-/* ── Typography Background Watermarks ────────────────── */
+/* â”€â”€ Typography Background Watermarks â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .mobile-phone-bar {
     display: none;
     width: 100%;
@@ -570,7 +570,7 @@ h6,
 .bg-watermark {
     position: absolute;
     font-family: 'Cormorant Garamond', serif;
-    font-size: 25rem;
+    font-size: 10rem;
     font-weight: 700;
     line-height: 0.8;
     color: #F2F2F2;
@@ -603,7 +603,7 @@ h6,
 
     /* Watermark size reduction */
     .bg-watermark {
-        font-size: 10rem !important;
+        font-size: 4rem !important;
     }
 
     /* Mobile Header adjustments */
@@ -618,7 +618,7 @@ h6,
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 
-    /* ── BOUTIQUE: Tight leading on all headings ───────── */
+    /* â”€â”€ BOUTIQUE: Tight leading on all headings â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     h1,
     h2 {
         line-height: 1 !important;
@@ -635,7 +635,7 @@ h6,
         word-break: break-word;
     }
 
-    /* ── Proportional subtitle/label scaling ───────────── */
+    /* â”€â”€ Proportional subtitle/label scaling â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     h3 {
         font-size: 1.4rem !important;
     }
@@ -667,13 +667,16 @@ h6,
 
     /* Hero title: Boutique editorial size (Handled by fluid clamp now) */
     .hero-title {
-        line-height: 0.95 !important;
+        font-size: 2.4rem !important;
+        /* Calibrated to fit 4 lines and dominate section titles */
+        line-height: 1 !important;
+        letter-spacing: -0.04em !important;
         max-width: 100% !important;
         word-break: break-word !important;
     }
 
 
-    /* ── Mobile: Footer smaller padding ─────────────── */
+    /* â”€â”€ Mobile: Footer smaller padding â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     .footer-spacious {
         padding: 40px 5% 24px 5% !important;
     }
@@ -688,22 +691,26 @@ h6,
     }
 
     .footer-spacious p,
-    .footer-spacious a,
+    .footer-spacious a:not(.text-5xl),
     .footer-spacious li {
         font-size: 0.7rem !important;
     }
 
-    /* ── Mobile: Nav Logo slightly larger ───────────── */
+    .footer-spacious a.text-5xl {
+        font-size: 2.2rem !important;
+    }
+
+    /* â”€â”€ Mobile: Nav Logo slightly larger â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     .logo-gpd {
         font-size: 1.75rem !important;
     }
 
-    /* ── Mobile: Hamburger menu font smaller ─────────── */
+    /* â”€â”€ Mobile: Hamburger menu font smaller â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     #mobile-menu a {
         font-size: 1.5rem !important;
     }
 
-    /* ── Mobile: Contact section stacked layout ──────── */
+    /* â”€â”€ Mobile: Contact section stacked layout â”€â”€â”€â”€â”€â”€â”€â”€ */
     .contact-map-wrapper {
         position: relative !important;
         width: 100% !important;
@@ -723,7 +730,7 @@ h6,
         padding: 24px !important;
     }
 
-    /* ── Mobile: Contact form inputs smaller ──────────── */
+    /* â”€â”€ Mobile: Contact form inputs smaller â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     .contact-form-wrapper input,
     .contact-form-wrapper select,
     .contact-form-wrapper textarea {
@@ -741,7 +748,7 @@ h6,
         font-size: 0.7rem !important;
     }
 
-    /* ── Mobile: Testimonials smaller ─────────────────── */
+    /* â”€â”€ Mobile: Testimonials smaller â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
     .testimoniosSwiper .swiper-slide {
         padding: 24px !important;
     }
@@ -750,7 +757,7 @@ h6,
         font-size: 1.2rem !important;
     }
 
-    /* ── Mobile: WhatsApp button wider, centered ─────── */
+    /* â”€â”€ Mobile: WhatsApp button wider, centered â”€â”€â”€â”€â”€â”€â”€ */
     #wa-toggle {
         left: 50% !important;
         right: auto !important;
